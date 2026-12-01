@@ -58,9 +58,9 @@ def icons(s):
 
 # ---------------------------------------------------------------- HOME
 PAGES["index.html"] = (
-    "Cub Scout Pack 3049 | Leo, Indiana",
-    "Cub Scout Pack 3049 in Leo, Indiana. Kindergarten through 5th grade boys and girls. Den meetings Mondays at 6:30 PM at Cedar Creek Church.",
-    """
+    'Cub Scout Pack 3049 | Leo, Indiana',
+    'Cub Scout Pack 3049 in Leo, Indiana. Kindergarten through 5th grade boys and girls. Den meetings Mondays at 6:30 PM at Cedar Creek Church.',
+    r'''
 <section class="hero">
   <div class="wrap">
     <span class="eyebrow">Leo, Indiana &middot; Pokagon District</span>
@@ -92,39 +92,451 @@ PAGES["index.html"] = (
   </svg>
 </section>
 
-<section class="section" data-until="2026-08-31">
+<section class="section" id="finish" data-until="2026-11-23">
   <div class="wrap">
-    <div class="bigevent" id="blastoff" data-until="2026-08-31">
+    <div class="bigevent" style="border-color:var(--fire-500)">
+      <div class="pu__head" style="display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:.4rem 1.2rem">
+        <div>
+          <span class="eyebrow">Last day of the popcorn sale</span>
+          <h2 style="margin:0">Tonight is the end of the popcorn sale. Let's finish strong!</h2>
+        </div>
+        <span class="muted" style="font-family:var(--mono);font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase">Figures as of Monday afternoon, November 23</span>
+      </div>
+      <p class="lede" style="max-width:72ch;margin-top:1rem">This is it. Every sale, every donation and every online order rung in
+         <strong>by tonight, Monday, November 23</strong> counts toward your Scout's total, adds to their Amazon gift card, and
+         helps pay for the pack's year. After tonight nothing more can be added. One more ask, one more text, one more sale: it all counts.</p>
+
+      <div class="facts" style="margin-top:1.6rem">
+        <div class="fact"><div class="fact__num">$58,784</div><div class="fact__label">sold so far, product, donations and online orders</div></div>
+        <div class="fact"><div class="fact__num">2,439</div><div class="fact__label">containers of popcorn sold</div></div>
+        <div class="fact"><div class="fact__num">50</div><div class="fact__label">Scouts with their year covered at $525</div></div>
+        <div class="fact"><div class="fact__num">17</div><div class="fact__label">free summer camps earned at $1,600</div></div>
+        <div class="fact"><div class="fact__num">5</div><div class="fact__label">families in the Winner's Circle at $3,000</div></div>
+      </div>
+
+
+      <div class="grid grid--2" style="align-items:start;margin-top:2rem">
+        <div>
+          <h3 style="margin-top:0">How to make today count</h3>
+          <ul class="checklist checklist--yes">
+            <li><strong>One last ask.</strong> A few texts to grandparents, neighbors and coworkers, a quick walk around the block after school, or a stop at a neighbor's door. Most of what sells today will come from asks that take two minutes.</li>
+            <li><strong>Sell what you already have at home.</strong> Every container you sell today is one you do not have to bring back tonight.</li>
+            <li><strong>Donations count dollar for dollar.</strong> Ring them in Square as a donation under your Scout's name.</li>
+            <li><strong>Online orders count too</strong>, and they ship straight to the customer. Share your Scout's link one more time today.</li>
+            <li><strong>Ring every sale in Square under your Scout's name before the end of the night.</strong> A sale that is not in Square does not count toward a milestone, or toward the gift card.</li>
+            <li><strong>Carrying a buyout?</strong> A sale to a customer is your best move. Every $1 sold takes about 57 cents off the buyout, and at $525 per Scout it is gone.</li>
+          </ul>
+        </div>
+        <div>
+          <h3 style="margin-top:0">Milestones within reach</h3>
+          <div class="bigevent__meta" style="margin-top:.4rem">
+            <div><span class="k">$525 per Scout</span><span class="v">The year is covered<small>The buyout drops to $0. At our average of about $21 a container, $100 short is about 5 containers.</small></span></div>
+            <div><span class="k">$1,600</span><span class="v">Free summer camp<small>Seventeen free camps earned so far. A few families are only a sale or two away.</small></span></div>
+            <div><span class="k">$3,000</span><span class="v">The Winner's Circle<small>Five families are in. Congratulations, and thank you.</small></span></div>
+            <div><span class="k">Every dollar</span><span class="v">4% back as an Amazon gift card<small>No minimum. $400 sold earns $16, $1,000 earns $40, $3,000 earns $120. It is your Scout's to keep.</small></span></div>
+          </div>
+          <div class="btn-row" style="margin-top:1.2rem">
+            <a class="btn btn--primary" href="popcorn.html#calculator">Check your Scout's number</a>
+            <a class="btn btn--solid" href="popcorn.html#update">Full sale update</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="alert" style="margin-top:2rem">
+        <h3 style="margin-top:0">Tonight, Monday, November 23, is the last popcorn day</h3>
+        <p>Pack meeting at 6:30 PM at Cedar Creek Church (Monarch Butterfly Conservation, plus the first word on the
+           Pinewood Derby). <strong>All unsold popcorn comes back tonight</strong>, and every sale needs to be in Square by
+           the end of the night. Nothing can be added after tonight.</p>
+      </div>
+
+      <h3 style="margin-top:2.25rem">After tonight: how settling up works</h3>
+      <div class="grid grid--2" style="align-items:start">
+        <div>
+          <ul class="checklist">
+            <li><strong>Do not write a check yet.</strong> Final sales figures and each family's number go out the week of November 23, after the audit. Wait for that packet.</li>
+            <li><strong>One check per family, payable to "Pack 3049," due Tuesday, December 1.</strong> It covers three things: the cash sales you collected and are holding, any buyout if a Scout finished short of $525, and the $100 registration if it is not paid yet.</li>
+            <li><strong>Please hold popcorn and buyout checks until after Thanksgiving.</strong> We finish the final audit first.</li>
+            <li><strong>Please do not turn in cash.</strong> One check lets the pack follow every dollar from your sale to the pack's account.</li>
+            <li>Registration can be paid any time in Square. If you do, it comes off your check.</li>
+            <li>Card sales and online orders went straight to the pack, so they are never part of what you owe.</li>
+          </ul>
+        </div>
+        <div>
+          <div class="card">
+            <h3>Example: one Scout, $400 sold</h3>
+            <p class="muted" style="margin-top:-.4rem">$250 paid by card, $150 in cash. Registration not paid yet.</p>
+            <table class="rota rota--example">
+              <tbody>
+                <tr><td>1. Cash sales you are holding</td><td style="text-align:right">$150.00</td></tr>
+                <tr><td>2. Buyout: $300 x ($125 short / $525)</td><td style="text-align:right">$71.43</td></tr>
+                <tr><td>3. Registration</td><td style="text-align:right">$100.00</td></tr>
+                <tr><td><strong>Check to Pack 3049</strong></td><td style="text-align:right"><strong>$321.43</strong></td></tr>
+              </tbody>
+            </table>
+            <p class="muted" style="margin-bottom:0">This Scout also earns a $16 Amazon gift card. The <a href="popcorn.html#calculator">calculator</a> runs the same math for your family; the final packet has the official numbers.</p>
+          </div>
+        </div>
+      </div>
+      <p class="muted" style="margin-top:1.4rem">Think your number is off, or need popcorn to finish a sale today? Start with your den leader, then the Popcorn
+         Kernel, or post in the <a href="https://band.us/n/a8a0b4Jfwc2b5">BAND app</a>.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="settle" data-from="2026-11-24" data-until="2026-12-07">
+  <div class="wrap">
+    <div class="bigevent">
+      <span class="eyebrow">Popcorn settle up &middot; new deadline</span>
+      <h2>Settle up by Monday, December 7</h2>
+      <p class="lede" style="max-width:72ch">The council gave the pack an extension on our popcorn payment, which was due Friday,
+         December 4. <strong>Our new deadline to settle up is Monday, December 7.</strong> Getting checks in as early as possible
+         still helps, since the pack pays the council the full invoice.</p>
+      <div class="grid grid--2" style="align-items:start;margin-top:1.4rem">
+        <div>
+          <h3 style="margin-top:0">One check per family covers three things</h3>
+          <ol class="essentials">
+            <li><strong>All the cash you collected</strong> from popcorn sales and donations.</li>
+            <li><strong>Your buyout</strong>, if your Scout sold less than $525. It is prorated: $300 x (525 minus sales) / 525 per Scout.</li>
+            <li><strong>Registration</strong>, if it has not been paid in Square yet: $100 per Scout, less one $10 sibling discount per family and the leader discount.</li>
+          </ol>
+          <p>Card sales already went to the pack, so do not include those.</p>
+          <ul class="checklist">
+            <li><strong>Make checks out to "Pack 3049"</strong> with your Scout's name on the memo line.</li>
+            <li><strong>Bring it to the meeting on Monday, December 7</strong> (6:30 PM, Cedar Creek Church), or ask the Popcorn Kernel about dropping it off sooner.</li>
+            <li><strong>Checks are best:</strong> card fees cost the pack about 3%. If a check is not possible, you can pay by card in Square using <strong>Popcorn Settle Up</strong>.</li>
+            <li>Please do not turn in cash.</li>
+          </ul>
+          <div class="btn-row" style="margin-top:1rem">
+            <a class="btn btn--primary" href="popcorn.html#calculator">Estimate your number</a>
+            <a class="btn btn--solid" href="popcorn.html#update">How we finished</a>
+          </div>
+        </div>
+        <div>
+          <div class="card">
+            <h3>Example: one Scout, $400 sold</h3>
+            <p class="muted" style="margin-top:-.4rem">$250 paid by card, $150 in cash. Registration not paid yet.</p>
+            <table class="rota rota--example">
+              <tbody>
+                <tr><td>1. Cash sales you are holding</td><td style="text-align:right">$150.00</td></tr>
+                <tr><td>2. Buyout: $300 x ($125 short / $525)</td><td style="text-align:right">$71.43</td></tr>
+                <tr><td>3. Registration</td><td style="text-align:right">$100.00</td></tr>
+                <tr><td><strong>Check to Pack 3049</strong></td><td style="text-align:right"><strong>$321.43</strong></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="card" style="margin-top:1.2rem">
+            <h3>Not sure of your amount?</h3>
+            <p>Ask the Popcorn Kernel, Michael Bechill, through your den leader or the <a href="https://band.us/n/a8a0b4Jfwc2b5">BAND app</a>.
+               He will send your family's number, along with a full audit of your Scout's Square sales and signed checkout
+               sheets if you would like one.</p>
+            <p class="muted" style="margin-bottom:0"><strong>A note on registration:</strong> earlier this fall some registrations were rung in
+               Square with the pack's old discounts, which Square applied to every Scout instead of once per family. If yours was
+               paid that way, you paid what the register charged and nothing more is owed.</p>
+          </div>
+        </div>
+      </div>
+      <div class="callout" style="margin-bottom:0">
+        <p><strong>How we finished:</strong> $61,327, our second best year ever. 37 families covered their Scout's year, 18 Scouts
+           earned free camp, and 5 families made the Winner's Circle. Thank you for all the hours on doorsteps, at booths and at
+           the table. The Scouts did an amazing job.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="meetings" data-until="2026-12-14">
+  <div class="wrap">
+    <div class="bigevent">
       <div class="flyer">
         <figure class="flyer__pin">
-          <a href="images/popcorn-blastoff-2026.jpg">
-            <img src="images/popcorn-blastoff-2026.jpg" width="1103" height="1426" alt="Pack 3049 Popcorn Blast-Off flyer. A two-liter bottle rocket with red fins and a red nose cone launches through a cloud of popcorn, trailing fire. Cub Scouts Pack 3049, Popcorn Blast-Off. Monday August 31 at 6:30 PM, Cedar Creek Church. Parents talk popcorn. Kids blast off bottle rockets. Class B street clothes. Water rockets and popcorn. Bring an empty two-liter bottle, and an extra for a friend if you have one. Scouts will bring home popcorn Monday to sell.">
+          <a href="images/upcoming-meetings-2026-11.jpg">
+            <img src="images/upcoming-meetings-2026-11.jpg" width="1102" height="1427" loading="lazy" alt="Cub Scout Pack 3049 Upcoming Meetings flyer. Learn, serve, explore, grow. November 9: Cubservation, conservation and community service, with a 10 minute flag ceremony, 25 minutes for Lions, Tigers and Wolves with Metea, 25 minutes for Bears and Webelos with Metea, and 25 minutes of den specific choice; service with Metea, learn about Metea's community service opportunities and how our dens can get involved. November 16: Flag Respect and Etiquette, first 20 minutes flag ceremony and flag folding, afterward den specific choice. November 23: Monarch Butterfly Conservation, Champions for Nature, 10 minute flag ceremony and announcements introducing the Pinewood Derby; dens can use the day as a work day, a planning day, or to begin or continue a project; remaining time den specific. November 30: No Cub Scouts, extended Thanksgiving break; pack meeting is not held so leaders can spend time with family; this day can be added for your den to catch up on adventures. December 7: Camping Essentials, station rotation of hands on camping skills such as gear, setup and safety, then 15 to 20 minutes of den specific work. December 14: Arrow of Light Crossover and Awards, celebrate our Arrow of Light Scouts as they cross over to Scouts BSA and recognize Scout achievements and awards.">
           </a>
           <figcaption class="flyer__cap">Tap the flyer to open it full size</figcaption>
         </figure>
         <div>
-          <span class="eyebrow" data-event-date="2026-08-31">This Monday</span>
-          <h2>Popcorn Blast-Off</h2>
-          <p>Popcorn season starts with a bang. While the grown-ups get the rundown on this year's
-             sale, the Scouts head outside to build water rockets out of two-liter bottles and launch
-             them. Build it, blast it, do it again.</p>
-          <div class="bigevent__meta">
-            <div><span class="k">When</span><span class="v">Monday, August 31<small>6:30 PM</small></span></div>
-            <div><span class="k">Where</span><span class="v">Cedar Creek Church<small>12606 Leo Road, Fort Wayne, IN 46845</small></span></div>
-            <div><span class="k">Wear</span><span class="v">Class B<small>Scout T-shirt or regular street clothes</small></span></div>
+          <span class="eyebrow">Through the winter break</span>
+          <h2>The next six Mondays</h2>
+          <p class="lede">Every meeting is at Cedar Creek Church at 6:30 PM unless BAND says otherwise.
+             Here is what each night is about, so you know what your Scout is walking into.</p>
+
+          <div class="table-scroll">
+            <table class="rota rota--stack">
+              <caption class="visually-hidden">Upcoming Monday meetings, November 9 to December 14</caption>
+              <thead><tr><th scope="col">Date</th><th scope="col">Theme</th><th scope="col">What happens</th></tr></thead>
+              <tbody>
+                <tr data-date="2026-11-09"><td><strong>Nov 9</strong></td><td><strong>Cubservation</strong><br><span class="muted">Conservation and community service</span></td><td>Flag ceremony, then Metea County Park leads two sessions: Lions, Tigers and Wolves first, Bears and Webelos second. Learn about Metea's service opportunities and how our dens can get involved. Dens finish with their own choice.</td></tr>
+                <tr data-date="2026-11-16"><td><strong>Nov 16</strong></td><td><strong>Flag Respect and Etiquette</strong></td><td>First 20 minutes: flag ceremony and flag folding. Then den specific choice. <strong>Watch BAND for the location.</strong></td></tr>
+                <tr data-date="2026-11-23"><td><strong>Nov 23</strong></td><td><strong>Monarch Butterfly Conservation</strong><br><span class="muted">Champions for Nature, pack meeting</span></td><td>Flag ceremony and announcements, including the first word on the <strong>Pinewood Derby</strong>. Dens choose a work day, a planning day, or start a habitat project. Also the <strong>last day of the popcorn sale</strong>.</td></tr>
+                <tr data-date="2026-11-30"><td><strong>Nov 30</strong></td><td><strong>No Cub Scouts</strong><br><span class="muted">Extended Thanksgiving break</span></td><td>No pack meeting, so leaders can be with family. A den may use the night to catch up on adventures; your den leader will say if yours is meeting.</td></tr>
+                <tr data-date="2026-12-07"><td><strong>Dec 7</strong></td><td><strong>Camping Essentials</strong></td><td>Three hands on stations, 10 minutes each: <strong>knot tying</strong>, a <strong>tent setup race</strong>, and <strong>s'mores with fire safety</strong> (an adult leader lights and tends the fire). Then 15 to 20 minutes of den work on the Camping Adventure. <a href="#camping-plan">See the station plan</a>.</td></tr>
+                <tr data-date="2026-12-14"><td><strong>Dec 14</strong></td><td><strong>Arrow of Light Crossover and Awards</strong><br><span class="muted">Pack meeting</span></td><td>Celebrate our Arrow of Light Scouts as they cross over to Scouts BSA, and recognize the fall's achievements and awards. Bring the whole family.</td></tr>
+              </tbody>
+            </table>
           </div>
-          <h3>Bring an empty two-liter bottle</h3>
-          <ul class="checklist checklist--yes">
-            <li>One empty two-liter bottle per Scout, that is their rocket</li>
-            <li>An extra for a friend if you have one</li>
-            <li>Rinse it out, labels can stay on</li>
-          </ul>
-          <p><strong>Scouts take their popcorn home that night</strong> and can start selling right away.</p>
-          <div class="btn-row">
-            <a class="btn btn--primary" href="https://maps.google.com/?q=12606+Leo+Rd,+Fort+Wayne,+IN+46845">Get directions</a>
-            <a class="btn btn--solid" href="popcorn.html">How the sale works</a>
+
+          <div class="btn-row" style="margin-top:1.4rem">
+            <a class="btn btn--primary" href="calendar.html">Full schedule</a>
+            <a class="btn btn--solid" href="https://maps.google.com/?q=12606+Leo+Rd,+Fort+Wayne,+IN+46845">Directions to the church</a>
           </div>
         </div>
+      </div>
+
+      <div id="camping-plan" data-until="2026-12-07" style="margin-top:2.5rem">
+        <h3>How the December 7 night runs</h3>
+        <p>Camping Essentials is a 30 minute rotation through three stations, about 10 minutes each, with Scouts
+           split into three groups. Younger Scouts pair with an older buddy at the knot station. Only adults handle
+           the fire, and it is not out until it is cool to the touch. Dress for a cold night: hats, gloves, warm layers.</p>
+        <div class="grid grid--3" style="align-items:start">
+          <div class="card card--stem"><h3>1. Knot tying</h3><p>A square knot and a bowline with thick rope, demonstrated slowly, then tried. Ages 5 to 7 do the square knot with an older buddy. Finish with a challenge: tie the square knot on your own.</p></div>
+          <div class="card card--stem"><h3>2. Tent setup race</h3><p>A small tent laid out flat. The group raises it together, stakes the corners, and gets timed from flat to standing. Collapse, reset, and the next group tries to beat the time. Cheer teamwork, not just speed.</p></div>
+          <div class="card card--stem"><h3>3. S'mores and fire safety</h3><p>Fire lit and tended by an adult leader; Scouts stay outside the ring. Walk, never run, keep back, and practise stop, drop and roll. S'mores from pre packed kits, adults roast for the youngest. Wrappers in the trash bag.</p></div>
+        </div>
+        <figure class="widebill" style="max-width:620px;margin-left:auto;margin-right:auto">
+          <a href="images/camping-rotations-2026-12-07.jpg">
+            <img src="images/camping-rotations-2026-12-07.jpg" width="1179" height="1466" loading="lazy" alt="Camping Rotations plan for the Cub Scout pack meeting, ages 5 to 11, December, 30 minutes across 3 stations. Timeline: 0 to 2 minutes welcome, explain the 3 stations and split into 3 groups; 2 to 12 rotation 1, each group at its first station; 12 to 22 rotation 2, rotate on the whistle or timer; 22 to 30 rotation 3, ending with a 2 minute wrap up. Station 1, Knot Tying, 10 minutes: demo a square knot and a bowline with thick rope, hand out rope and let Scouts try both, younger Scouts ages 5 to 7 do just the square knot paired with an older buddy, finish with a challenge to tie the square knot correctly on your own; leader tip, thick rope is much easier for little hands than paracord or string. Station 2, Tent Setup Race: start with a small pop up or 2 person tent laid out flat, the group clips or threads the poles, raises the tent and stakes the corners, time the group from start to standing tent, collapse, reset and let the next group try to beat the time; leader tip, keep it fun not competitive, cheer fast teamwork. Station 3, Campfire S'mores and Fire Safety: fire ready on arrival and an adult leader lights and tends it, Scouts stay outside the fire ring; fire safety first, walk never run, keep back, practise stop drop and roll; make s'mores from pre packed kits, adults roast for the youngest, older Scouts use long sticks one at a time; eat together and all wrappers go in the trash bag; leader tip, cold night, hats, gloves, warm layers, water bucket by the fire to put it out at the end. Supply list: thick rope, 3 lengths per group; 1 small tent per group or 1 tent shared with a timer; tent poles and stakes, complete set; graham crackers, chocolate, marshmallows, 1 kit per Scout; long roasting sticks, 1 per Scout, plus plates, napkins, trash bag; timer or whistle; station signs optional; firewood and lighter, adults only, plus bucket of water. Wrap up, last 2 minutes: ask what was hardest, ask what you would do differently on a real campout, remind everyone only adults manage the fire and it is not out until it is cool to the touch.">
+          </a>
+          <figcaption>The station plan leaders are working from. Tap to open it full size.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--pine" id="volunteer" data-until="2026-12-31">
+  <div class="wrap">
+    <div class="flyer">
+      <figure class="flyer__pin">
+        <a href="images/volunteer-roles-2026.jpg">
+          <img src="images/volunteer-roles-2026.jpg" width="1102" height="1427" loading="lazy" alt="Cub Scout Pack 3049 Needs You flyer. Help keep Pack 3049 strong, active and full of adventure. We are looking for dedicated volunteers to fill key leadership and support roles. Open volunteer positions: Popcorn Kernel and Assistant Popcorn Kernel, lead and support our annual popcorn fundraiser, coordinate with council, manage orders and inventory, and help Scouts reach their goals. Committee Chair, lead the pack committee, run meetings, and ensure the pack has the support, planning and resources it needs. Co-Cubmaster, share leadership of the pack program with the Cubmaster, be the first to events, plan the schedule, and lead pack meetings and other activities. Pack Trainer, ensure leaders and committee members complete all required training, track training status, and help new volunteers get started. Assistant Treasurer, provide continuity and financial oversight by supporting the Treasurer with records, payments, reimbursements and financial reporting. Advancement Coordinator, enter advancements into Scoutbook, order awards from council, and organize award distribution. Pinewood Derby Coordinator, plan and run the pack's Pinewood Derby, manage car registration and rules, organize the race and equipment such as track and timing, recruit volunteers, and coordinate awards. Other activity specific volunteers, help lead and organize special events and activities throughout the year such as camping, hiking, service projects, Blue and Gold, community events and more. Interested? Contact Nicole Howard, Co-Cubmaster, howardfamily411@gmail.com.">
+        </a>
+        <figcaption class="flyer__cap">Tap the flyer to open it full size</figcaption>
+      </figure>
+      <div>
+        <span class="eyebrow">Pack 3049 needs you</span>
+        <h2>Open volunteer roles, and why they matter</h2>
+        <p class="lede">Everything this pack does, from popcorn to the Pinewood Derby, is run by parents who
+           said yes. Several key roles are open right now. None of them require Scouting experience, all of
+           them come with help getting started, and most are shared jobs.</p>
+
+        <div class="grid grid--2" style="align-items:start;gap:1rem 1.4rem;margin-top:1.4rem">
+          <div class="card card--stem">
+            <h3>Popcorn Kernel and Assistant Kernel</h3>
+            <p>Lead or support the annual popcorn fundraiser: coordinate with council, manage orders and inventory, and help Scouts reach their goals.</p>
+          </div>
+          <div class="card card--stem">
+            <h3>Committee Chair</h3>
+            <p>Lead the pack committee, run the monthly meeting, and make sure the pack has the support, planning and resources it needs.</p>
+          </div>
+          <div class="card card--stem">
+            <h3>Co-Cubmaster</h3>
+            <p>Share leadership of the pack program with the Cubmaster: be the first to events, plan the schedule, and lead pack meetings and activities.</p>
+          </div>
+          <div class="card card--stem">
+            <h3>Pack Trainer</h3>
+            <p>Make sure leaders and committee members complete required training, track training status, and help new volunteers get started.</p>
+          </div>
+          <div class="card card--stem">
+            <h3>Assistant Treasurer</h3>
+            <p>Provide continuity and oversight by supporting the Treasurer with records, payments, reimbursements and financial reporting.</p>
+          </div>
+          <div class="card card--stem">
+            <h3>Advancement Coordinator</h3>
+            <p>Enter advancements into Scoutbook, order awards from council, and organize award distribution.</p>
+          </div>
+          <div class="card card--stem">
+            <h3>Pinewood Derby Coordinator</h3>
+            <p>Plan and run the pack's Pinewood Derby: car registration and rules, the race itself, track and timing equipment, volunteers and awards.</p>
+          </div>
+          <div class="card card--stem">
+            <h3>Activity volunteers</h3>
+            <p>Help lead and organize special events through the year: camping, hiking, service projects, Blue and Gold, community events and more.</p>
+          </div>
+        </div>
+
+        <div class="callout" style="margin-top:1.6rem">
+          <p><strong>Interested, or just curious what a role involves?</strong> Contact Nicole Howard, Co-Cubmaster, at
+             <a href="mailto:howardfamily411@gmail.com">howardfamily411@gmail.com</a>, or grab any leader on a Monday night.
+             Saying "tell me more" does not commit you to anything.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--tint" data-until="2026-10-26">
+  <div class="wrap">
+    <div class="bigevent" id="fallevent" data-until="2026-10-26">
+      <span class="eyebrow">Monday October 26, instead of the usual pack meeting</span>
+      <h2>Family Fall Event at Cedar Creek Produce</h2>
+      <p class="lede" style="max-width:70ch">The October pack meeting moves to the farm. Pumpkins, hay,
+         dinner from the concession stand, and the whole family is invited. Come any time between 5:30
+         and 7:30, stay as long as you like.</p>
+
+      <div class="grid grid--2" style="align-items:start;margin-top:1.5rem">
+        <div>
+          <div class="bigevent__meta">
+            <div><span class="k">When</span><span class="v">5:30 to 7:30 PM<small>Show up any time in that window. Not a sit down start.</small></span></div>
+            <div><span class="k">Where</span><span class="v">Cedar Creek Produce<small>11709 Clay Street, Leo, IN 46765</small></span></div>
+            <div><span class="k">Who</span><span class="v">Pack and family members<small>Bring the whole family. This one is not open to the public.</small></span></div>
+            <div><span class="k">Bring</span><span class="v">Money for dinner<small>Concessions are cash and carry, see the menu</small></span></div>
+          </div>
+          <div class="alert" style="margin-top:1.4rem">
+            <p><strong>Different time, different place.</strong> This is 5:30, not 6:30, and it is at the
+               farm on Clay Street, not the church. It replaces the October 26 pack meeting.</p>
+          </div>
+          <div class="btn-row" style="margin-top:1.2rem">
+            <a class="btn btn--primary" href="https://maps.google.com/?q=11709+Clay+St,+Leo,+IN+46765">Get directions</a>
+          </div>
+        </div>
+        <div>
+          <h3 style="margin-top:0">Dinner and concessions</h3>
+          <div class="table-scroll" style="margin-top:.8rem">
+            <table class="rota">
+              <thead><tr><th>Item</th><th>Price</th></tr></thead>
+              <tbody>
+                <tr><td>Hot dog</td><td>$3.00</td></tr>
+                <tr><td>Chili dog</td><td>$4.00</td></tr>
+                <tr><td>Bowl of chili</td><td>$4.00</td></tr>
+                <tr><td>Walking taco</td><td>$3.50</td></tr>
+                <tr><td>Pumpkin muffin</td><td>$2.00</td></tr>
+                <tr><td>Popcorn</td><td>$1.00</td></tr>
+                <tr><td>Chips</td><td>$1.00</td></tr>
+                <tr><td>Drinks</td><td>$1.00</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="muted" style="margin-top:.9rem"><strong>Allergy note.</strong> The chili and the pumpkin
+             muffins are home made by a pack family, not commercially produced. The chili contains beef,
+             onion, pinto and red beans, tomato, beef broth, <strong>honey</strong> and spices. The muffins
+             contain flour, sugar, squash, oil, <strong>eggs</strong>, cinnamon, nutmeg, allspice, baking soda
+             and salt. Honey means the chili is not for children under one year old.</p>
+        </div>
+      </div>
+
+      <div class="grid grid--2" style="margin-top:2rem;align-items:start">
+        <figure class="widebill" style="margin:0">
+          <a href="images/family-fall-event-2026-10-26.jpg">
+            <img src="images/family-fall-event-2026-10-26.jpg" width="1024" height="1536" loading="lazy" alt="Pack 3049 Family Fall Event at Cedar Creek Produce, 11709 Clay Street, Leo, Indiana 46765. Monday October 26, 5:30 to 7:30 PM, show up any time in that time frame. Bring the family. The event is for pack and family members only. There will be dinner and concessions, so bring money.">
+          </a>
+          <figcaption>The flyer</figcaption>
+        </figure>
+        <figure class="widebill" style="margin:0">
+          <a href="images/family-fall-event-concessions-2026.jpg">
+            <img src="images/family-fall-event-concessions-2026.jpg" width="1035" height="1600" loading="lazy" alt="Concessions menu. Hot dog 3 dollars, chili dog 4 dollars, bowl of chili 4 dollars, walking taco 3 dollars 50, pumpkin muffin 2 dollars, popcorn 1 dollar, chips 1 dollar, drinks 1 dollar. Notice: the pumpkin muffins and chili are home produced and processed and the production area has not been inspected by the state department of health, not for resale. Pumpkin muffins contain flour, sugar, squash, oil, eggs, water, cinnamon, nutmeg, allspice, baking soda, salt. Chili contains beef, onion, pinto beans, red beans, tomato, beef broth, honey, spices.">
+          </a>
+          <figcaption>The menu</figcaption>
+        </figure>
+      </div>
+
+      <div class="btn-row" style="margin-top:1.5rem">
+        <a class="btn btn--solid" href="calendar.html">See the full calendar</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--tint" id="council-extras" data-until="2027-01-09">
+  <div class="wrap">
+    <span class="eyebrow">Optional, from the council</span>
+    <h2>Extra Scouting this winter, for families who want more</h2>
+    <p class="lede" style="max-width:72ch">The Anthony Wayne Area Council runs a few programs of its own over the
+       winter. <strong>These are not Pack 3049 events and nobody is expected to go.</strong> Our Monday den and pack
+       meetings carry on as usual. If your family is looking for a little more Scouting, here are the options. Sign up
+       with the council directly, not through the pack.</p>
+
+    <div class="grid grid--2" style="align-items:start;margin-top:1.4rem">
+      <div class="card">
+        <span class="evt-optional">Council event, optional</span>
+        <h3>Christmas at Camp</h3>
+        <p><strong>Three weekends to pick from:</strong> December 4 to 5, December 11 to 12, or December 18 to 19.
+           Each runs 7:00 PM Friday to 9:00 PM Saturday, overnight at the council's camp.</p>
+        <p>Anthony Wayne Reservation, 2282 W 500 S, Pleasant Lake, IN 46779.</p>
+        <p class="muted">The council has not yet posted the cost or program details. Check the listing before you plan on it.</p>
+        <p><a href="https://scoutingevent.com/?OrgKey=BSA157&amp;calendarID=666801">Council listing for Christmas at Camp</a></p>
+      </div>
+      <div class="card">
+        <span class="evt-optional">Council event, optional</span>
+        <h3>Pinewood Derby Car Cut-out Day</h3>
+        <p><strong>Saturday, January 9, 9:00 AM to 1:00 PM</strong> at the AWAC Training Center, 8315 W Jefferson Blvd,
+           Fort Wayne.</p>
+        <p>Council volunteers bring the saws and sanders and help Scouts rough cut and shape their derby car, with tips
+           on finishing, paint, wheels and weights. A good option if you do not have tools at home. Our own pack
+           Pinewood Derby is in the spring; this is just a head start on the car.</p>
+        <p><a href="https://scoutingevent.com/?OrgKey=BSA157&amp;calendarID=709115">Council listing for Cut-out Day</a></p>
+      </div>
+    </div>
+    <p class="muted" style="margin-top:1.2rem">Both are also on the <a href="calendar.html">schedule page</a>, marked
+       "Council event, optional" so they are easy to tell apart from pack events.</p>
+  </div>
+</section>
+
+<section class="section" data-until="2026-10-25">
+  <div class="wrap">
+    <div class="bigevent" id="fallfest" data-until="2026-10-25">
+      <span class="eyebrow">Saturday October 24 and Sunday October 25</span>
+      <h2>Fall Festival and free Cub camping at CCLT</h2>
+      <p class="lede" style="max-width:70ch">Pleasant Lake Montessori School, Pack 3651 and the Anthony
+         Wayne Area Council are putting on a festival day at camp, and the camping that night is
+         <strong>free for every AWAC pack</strong>. That includes us.</p>
+
+      <figure class="widebill">
+        <a href="images/cclt-fall-festival-2026.jpg">
+          <img src="images/cclt-fall-festival-2026.jpg" width="1496" height="492" loading="lazy" alt="Fall Festival and Free Cub Camping Weekend at CCLT. Join Pleasant Lake Montessori School, Pack 3651, and the Anthony Wayne Area Council for a 5k Fun Run, a day of festival games and activities, and an opportunity to camp out at CCLT. Signs point to a fun run, games and activities, and a camp out.">
+        </a>
+        <figcaption>Tap the flyer to open it full size</figcaption>
+      </figure>
+
+      <h3 style="margin-top:2.25rem">Fall Festival, Saturday 10:00 AM to 2:00 PM</h3>
+      <div class="grid grid--2" style="align-items:start">
+        <div>
+          <ul class="checklist checklist--yes">
+            <li><strong>Carnival games and food</strong>, classic games and autumn treats</li>
+            <li><strong>Archery, fishing and slingshots</strong></li>
+            <li><strong>Bounce houses</strong></li>
+            <li><strong>Silent auction</strong>, prizes and local goods</li>
+          </ul>
+        </div>
+        <div>
+          <div class="bigevent__meta" style="margin-top:0">
+            <div><span class="k">Where</span><span class="v">Camp Chief Little Turtle<small>2282 S 500 E, Pleasant Lake, IN 46779</small></span></div>
+            <div><span class="k">Cost</span><span class="v">Free<small>The festival and the camping are free for AWAC packs</small></span></div>
+          </div>
+          <div class="btn-row" style="margin-top:1.2rem">
+            <a class="btn btn--primary" href="https://maps.google.com/?q=2282+S+500+E,+Pleasant+Lake,+IN+46779">Get directions</a>
+          </div>
+        </div>
+      </div>
+
+      <h3 style="margin-top:2.5rem">Stay the night, Saturday 3:00 PM to Sunday 11:00 AM</h3>
+      <div class="grid grid--2" style="align-items:start">
+        <div>
+          <div class="bigevent__meta">
+            <div><span class="k">Check in</span><span class="v">From 3:00 PM at Admin<small>Not before. Head to the Admin building first.</small></span></div>
+            <div><span class="k">Campsites</span><span class="v">First come, first served<small>No reservations, so earlier is better</small></span></div>
+            <div><span class="k">Out by</span><span class="v">11:00 AM Sunday</span></div>
+          </div>
+        </div>
+        <div>
+          <div class="callout">
+            <p><strong>Bring everything.</strong> Packs and families provide all their own meals and all
+               their own equipment. Tents, bedding, food, cooking gear, the lot. Nothing is provided and
+               there is no dining hall for this one.</p>
+          </div>
+          <p class="muted">If your Scout has never camped with the pack, this is a good first one. It is
+             one night, it is free, and it is on a camp they will already know from summer.</p>
+        </div>
+      </div>
+
+      <h3 style="margin-top:2.5rem">Family Fun Run, Saturday morning</h3>
+      <div class="bigevent__meta">
+        <div><span class="k">Registration</span><span class="v">8:00 AM</span></div>
+        <div><span class="k">Start</span><span class="v">9:00 AM<small>A 5k, before the festival opens</small></span></div>
+        <div><span class="k">Cost</span><span class="v">$5 a child, $10 an adult<small>This one is not free, unlike the rest of the day</small></span></div>
+      </div>
+
+      <div class="btn-row" style="margin-top:1.75rem">
+        <a class="btn btn--solid" href="camp.html">About Camp Chief Little Turtle</a>
       </div>
     </div>
   </div>
@@ -174,37 +586,37 @@ PAGES["index.html"] = (
     <p class="muted">Every Scout joins the den that matches the grade they are entering. Each rank has its own handbook, its own adventures, and its own patch to sew on.</p>
     <div class="patch-row">
       <figure class="patch">
-        <div class="patch__disc" style="--rank:#f2a516">{paw}</div>
+        <div class="patch__disc" style="--rank:#f2a516"><svg viewBox="0 0 48 48" fill="#fff" aria-hidden="true"><circle cx="13" cy="17" r="5"/><circle cx="23" cy="12" r="5.4"/><circle cx="33" cy="16" r="4.8"/><circle cx="40" cy="26" r="4"/><path d="M23 22c-6.5 0-12 5.4-12 11 0 4 3 6.4 6.4 6.4 2.2 0 3.4-1.1 5.6-1.1s3.4 1.1 5.6 1.1c3.4 0 6.4-2.4 6.4-6.4 0-5.6-5.5-11-12-11z"/></svg></div>
         <span class="patch__grade">Kindergarten</span>
         <div class="patch__name">Lions</div>
         <p class="patch__note">Short meetings, a grown up at every one, and a whole lot of firsts.</p>
       </figure>
       <figure class="patch">
-        <div class="patch__disc" style="--rank:#ef6c1a">{paw}</div>
+        <div class="patch__disc" style="--rank:#ef6c1a"><svg viewBox="0 0 48 48" fill="#fff" aria-hidden="true"><circle cx="13" cy="17" r="5"/><circle cx="23" cy="12" r="5.4"/><circle cx="33" cy="16" r="4.8"/><circle cx="40" cy="26" r="4"/><path d="M23 22c-6.5 0-12 5.4-12 11 0 4 3 6.4 6.4 6.4 2.2 0 3.4-1.1 5.6-1.1s3.4 1.1 5.6 1.1c3.4 0 6.4-2.4 6.4-6.4 0-5.6-5.5-11-12-11z"/></svg></div>
         <span class="patch__grade">1st grade</span>
         <div class="patch__name">Tigers</div>
         <p class="patch__note">Exploring the neighborhood and meeting the people who run it.</p>
       </figure>
       <figure class="patch">
-        <div class="patch__disc" style="--rank:#cf3a2c">{paw}</div>
+        <div class="patch__disc" style="--rank:#cf3a2c"><svg viewBox="0 0 48 48" fill="#fff" aria-hidden="true"><circle cx="13" cy="17" r="5"/><circle cx="23" cy="12" r="5.4"/><circle cx="33" cy="16" r="4.8"/><circle cx="40" cy="26" r="4"/><path d="M23 22c-6.5 0-12 5.4-12 11 0 4 3 6.4 6.4 6.4 2.2 0 3.4-1.1 5.6-1.1s3.4 1.1 5.6 1.1c3.4 0 6.4-2.4 6.4-6.4 0-5.6-5.5-11-12-11z"/></svg></div>
         <span class="patch__grade">2nd grade</span>
         <div class="patch__name">Wolves</div>
         <p class="patch__note">Outdoor skills, and the first real taste of doing it themselves.</p>
       </figure>
       <figure class="patch">
-        <div class="patch__disc" style="--rank:#2e7fb8">{paw}</div>
+        <div class="patch__disc" style="--rank:#2e7fb8"><svg viewBox="0 0 48 48" fill="#fff" aria-hidden="true"><circle cx="13" cy="17" r="5"/><circle cx="23" cy="12" r="5.4"/><circle cx="33" cy="16" r="4.8"/><circle cx="40" cy="26" r="4"/><path d="M23 22c-6.5 0-12 5.4-12 11 0 4 3 6.4 6.4 6.4 2.2 0 3.4-1.1 5.6-1.1s3.4 1.1 5.6 1.1c3.4 0 6.4-2.4 6.4-6.4 0-5.6-5.5-11-12-11z"/></svg></div>
         <span class="patch__grade">3rd grade</span>
         <div class="patch__name">Bears</div>
         <p class="patch__note">Tools, camp cooking, critters. Bears run the pumpkin contest.</p>
       </figure>
       <figure class="patch">
-        <div class="patch__disc" style="--rank:#3f8f5f">{tent}</div>
+        <div class="patch__disc" style="--rank:#3f8f5f"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 8 4 39h40z" fill="#fff"/><path d="M24 21 15.5 39h17z" fill="#0b1c14" opacity=".38"/></svg></div>
         <span class="patch__grade">4th grade</span>
         <div class="patch__name">Webelos</div>
         <p class="patch__note">Camping gets serious and Scouts start running things themselves.</p>
       </figure>
       <figure class="patch">
-        <div class="patch__disc" style="--rank:#1a4530">{arrow}</div>
+        <div class="patch__disc" style="--rank:#1a4530"><svg viewBox="0 0 48 48" fill="#fff" aria-hidden="true"><path d="M6 21h22v-8l14 11-14 11v-8H6z"/><circle cx="12" cy="9" r="2.6"/><circle cx="21" cy="6" r="2.1"/><circle cx="12" cy="39" r="2.6"/><circle cx="21" cy="42" r="2.1"/></svg></div>
         <span class="patch__grade">5th grade</span>
         <div class="patch__name">Arrow of Light</div>
         <p class="patch__note">The highest Cub Scout rank, and the bridge into a Scouts BSA troop.</p>
@@ -314,7 +726,7 @@ PAGES["index.html"] = (
     </div>
   </div>
 </section>
-""".replace("{paw}", PAW).replace("{tent}", TENT).replace("{arrow}", ARROW),
+''',
 )
 
 # ---------------------------------------------------------------- JOIN
@@ -521,9 +933,9 @@ PAGES["join.html"] = (
 
 # ---------------------------------------------------------------- CALENDAR
 PAGES["calendar.html"] = (
-    "Calendar | Cub Scout Pack 3049",
-    "The full Fall 2026 schedule for Cub Scout Pack 3049: den meetings, pack meetings, committee meetings, the Scouting Kick-Off, popcorn, parade, hike, and crossover, with dates, times, and locations.",
-    """
+    'Calendar | Cub Scout Pack 3049',
+    'The full Fall 2026 schedule for Cub Scout Pack 3049: den meetings, pack meetings, committee meetings, the Scouting Kick-Off, popcorn, parade, hike, and crossover, with dates, times, and locations.',
+    r'''
 <section class="hero hero--page">
   <div class="wrap">
     <span class="eyebrow">Calendar</span>
@@ -549,11 +961,13 @@ PAGES["calendar.html"] = (
       <div class="card card--accent">
         <h3>Committee meetings</h3>
         <p><strong>Thursdays, 7:00 PM</strong><br>Cedar Creek Church</p>
-        <p class="muted">All adults welcome, always. This is where the year actually gets planned.</p>
+        <p class="muted">The pack leadership meeting, and <strong>always open to every parent</strong>. No
+           title, invitation or reason needed. This is where the year actually gets planned, so if you have
+           ever wondered why something works the way it does, this is the room to ask in.</p>
       </div>
     </div>
     <div class="callout callout--info">
-      <p>Schedules move and weather happens. Changes go out through the <a href="{band}">BAND app</a> and the <a href="{facebook}">Facebook group</a> before they reach this page.</p>
+      <p>Schedules move and weather happens. Changes go out through the <a href="https://band.us/n/a8a0b4Jfwc2b5">BAND app</a> and the <a href="https://www.facebook.com/groups/784285322261671">Facebook group</a> before they reach this page.</p>
     </div>
   </div>
 </section>
@@ -569,8 +983,9 @@ PAGES["calendar.html"] = (
         <tbody>
           <tr data-date="2026-08-06"><td>Thu, Aug 6</td><td>4:15 PM</td><td>Cedarville kindergarten recruitment</td><td>Cedarville Elementary School</td></tr>
           <tr data-date="2026-08-10"><td>Mon, Aug 10</td><td>4:15 PM</td><td>Cedarville 1st to 3rd grade recruitment</td><td>Cedarville Elementary School</td></tr>
-          <tr data-date="2026-08-20"><td>Thu, Aug 20</td><td>7:00 PM</td><td>August committee meeting</td><td>Cedar Creek Church</td></tr>
+          <tr data-date="2026-08-20"><td>Thu, Aug 20</td><td>7:00 PM</td><td>August committee meeting <span class="muted">(pack leadership, open to all parents)</span></td><td>Cedar Creek Church</td></tr>
           <tr data-date="2026-08-24"><td><strong>Mon, Aug 24</strong></td><td><strong>6:30 to 8:00 PM</strong></td><td><strong>Scouting Kick-Off</strong><br>Registration, games, food, and the Scout Shop on site. Bring the whole family.</td><td>Riverside Gardens Park<br>14701 Schwartz Rd, Grabill</td></tr>
+          <tr data-date="2026-08-26"><td>Wed, Aug 26</td><td>6:00 PM</td><td><strong>Popcorn delivery and sorting party</strong>, 339 cases broken down for the pack</td><td>Dan Noll's house</td></tr>
           <tr data-date="2026-08-31"><td>Mon, Aug 31</td><td>6:30 PM</td><td><strong>August pack meeting:</strong> Popcorn Kick-Off and water rockets<br><span class="evt-flag">Setup and cleanup: Arrow of Light</span></td><td>Cedar Creek Church<br>12606 Leo Rd, Fort Wayne</td></tr>
         </tbody>
       </table>
@@ -587,12 +1002,19 @@ PAGES["calendar.html"] = (
         <caption class="visually-hidden">September 2026 schedule</caption>
         <thead><tr><th scope="col">Date</th><th scope="col">Time</th><th scope="col">Event</th><th scope="col">Where</th></tr></thead>
         <tbody>
+          <tr data-date="2026-09-02"><td>Wed, Sep 2</td><td>6:00 to 8:30 PM</td><td><strong>Starter pack checkout party</strong>, pick up your Scout's $525 starter pack or stay and help build them</td><td>Dan Noll's house</td></tr>
           <tr data-date="2026-09-07"><td>Mon, Sep 7</td><td></td><td class="muted">No Cub Scouts, Labor Day</td><td></td></tr>
-          <tr data-date="2026-09-10"><td>Thu, Sep 10</td><td>7:00 PM</td><td>September committee meeting</td><td>Cedar Creek Church</td></tr>
-          <tr data-date="2026-09-12"><td>Sat, Sep 12</td><td>9:30 AM</td><td>Grabill County Fair Parade</td><td>Downtown Grabill, lineup details on BAND</td></tr>
+          <tr data-date="2026-09-10"><td>Thu, Sep 10</td><td>All day</td><td><strong>Grabill Days</strong>, pack popcorn booth open all day. Popcorn pickup 6:00 to 9:00 PM, signed out on the official sheet.</td><td>In front of Grabill Veterinary Clinic<br>13328 Main Street, Grabill</td></tr>
+          <tr data-date="2026-09-11"><td>Fri, Sep 11</td><td>All day</td><td><strong>Grabill Days</strong>, booth open all day. Popcorn pickup 6:00 to 9:00 PM.</td><td>In front of Grabill Veterinary Clinic</td></tr>
+          <tr data-date="2026-09-12"><td>Sat, Sep 12</td><td>Line up 9:30, steps off 10:00 AM</td><td><strong>Grabill Days parade.</strong> Pack 3049 was Purple 32, staging behind the softball diamonds.</td><td>Downtown Grabill</td></tr>
+          <tr data-date="2026-09-12"><td>Sat, Sep 12</td><td>After the parade to close</td><td><strong>Grabill Days</strong>, booth reopens after the parade and runs until the fair closes at 9:00 PM. Pickup available too.</td><td>In front of Grabill Veterinary Clinic</td></tr>
           <tr data-date="2026-09-14"><td>Mon, Sep 14</td><td></td><td class="muted">No Cub Scouts, EACS in-service day</td><td></td></tr>
+          <tr data-date="2026-09-17"><td>Thu, Sep 17</td><td>7:00 PM</td><td>September committee meeting, <span class="muted">moved a week so families could sell at Grabill Days</span></td><td>Cedar Creek Church</td></tr>
           <tr data-date="2026-09-21"><td>Mon, Sep 21</td><td>6:30 PM</td><td><strong>1st den meeting:</strong> Bobcat adventure</td><td>Cedar Creek Church</td></tr>
-          <tr data-date="2026-09-28"><td>Mon, Sep 28</td><td>6:30 PM</td><td><strong>September pack meeting:</strong> Safety Day and bike rodeo</td><td>Safety Village<br>1270 S Phoenix Parkway, Fort Wayne</td></tr>
+          <tr data-date="2026-09-25"><td>Fri, Sep 25 to Sun, Sep 27</td><td>Fri 5 to 9, Sat 9 to 9, Sun 11 to 8</td><td><strong>Power Up with Scouting</strong>, council recruiting weekend. $10 a person. <a href="https://scoutingevent.com/?OrgKey=BSA157&amp;calendarID=706339">Details</a></td><td>Power Up Action Park<br>5310 Merchandise Drive, Fort Wayne</td></tr>
+          <tr data-date="2026-09-25"><td>Fri, Sep 25</td><td></td><td><strong>Mountain Munch resupply</strong> picked up. Back in stock at the Monday meeting. Jalapeno Cheese has no restock date.</td><td></td></tr>
+          <tr data-date="2026-09-28"><td>Mon, Sep 28</td><td>6:30 to 7:30 PM</td><td><strong>September pack meeting:</strong> Safety Day and bike rodeo, with the Leo-Grabill firefighters. Bring a bike and a helmet. <strong>Moved from Safety Village.</strong></td><td>Cedar Creek Church<br>12606 Leo Road, Fort Wayne</td></tr>
+          <tr data-date="2026-09-28"><td>Mon, Sep 28</td><td>6:30 PM</td><td><strong>Bobcat Adventure form due</strong>, bring the completed sheet or send your den leader a photo. <a href="index.html#bobcat">What to finish at home</a></td><td>Cedar Creek Church</td></tr>
         </tbody>
       </table>
     </div>
@@ -609,11 +1031,16 @@ PAGES["calendar.html"] = (
         <caption class="visually-hidden">October 2026 schedule</caption>
         <thead><tr><th scope="col">Date</th><th scope="col">Time</th><th scope="col">Event</th><th scope="col">Where</th></tr></thead>
         <tbody>
-          <tr data-date="2026-10-05"><td>Mon, Oct 5</td><td>6:30 PM</td><td><strong>2nd den meeting:</strong> fall hike, The Great Outdoors</td><td>Metea County Park<br>8401 Union Chapel Rd, Fort Wayne</td></tr>
+          <tr data-date="2026-10-05"><td>Mon, Oct 5</td><td><strong>6:00 to 7:00 PM</strong></td><td><strong>2nd den meeting:</strong> fall hike, The Great Outdoors. <strong>Starts half an hour early.</strong> Meet at the pavilion by the playground. <strong>Do not pay at the gate</strong>, the pack is covering entry. Bring the six essentials.</td><td>Metea County Park<br>8401 Union Chapel Rd, Fort Wayne</td></tr>
           <tr data-date="2026-10-08"><td>Thu, Oct 8</td><td>7:00 PM</td><td>October committee meeting</td><td>Cedar Creek Church</td></tr>
           <tr data-date="2026-10-12"><td>Mon, Oct 12</td><td></td><td class="muted">No Cub Scouts, fall break</td><td></td></tr>
-          <tr data-date="2026-10-19"><td>Mon, Oct 19</td><td>6:30 PM</td><td><strong>3rd den meeting:</strong> Fitness Fun</td><td>Cedar Creek Church</td></tr>
-          <tr data-date="2026-10-26"><td>Mon, Oct 26</td><td>6:30 PM</td><td><strong>October pack meeting:</strong> Fall Family Fun</td><td>Cedar Creek Produce<br>11709 Clay St, Leo-Cedarville, IN 46765</td></tr>
+          <tr data-date="2026-10-19"><td>Mon, Oct 19</td><td>6:30 to 7:40 PM</td><td><strong>3rd den meeting: Fitness Fun Day.</strong> Four ten minute stations, nutrition, hygiene, fitness and healthy minds, every den rotates through all four. Class B. <a href="index.html#fitness">Rotation schedule</a></td><td>Cedar Creek Church</td></tr>
+          <tr data-date="2026-10-19"><td>Mon, Oct 19</td><td>At the meeting</td><td><strong>Popcorn swap and last return night.</strong> Bring back what is not selling, take what you need. This is the last Monday unsold popcorn can go back to council.</td><td>Cedar Creek Church</td></tr>
+          <tr data-date="2026-10-23"><td>Fri, Oct 23</td><td>Noon</td><td><strong>Council popcorn return deadline.</strong> The pack's unsold product goes back to council. Anything not returned by the Oct 19 meeting is the pack's to pay for.</td><td>Council</td></tr>
+          <tr data-date="2026-10-24"><td>Sat, Oct 24</td><td>8:00 AM</td><td><strong>Family Fun Run</strong> at CCLT, 5k. Registration 8:00, start 9:00. $5 a child, $10 an adult.</td><td>Camp Chief Little Turtle</td></tr>
+          <tr data-date="2026-10-24"><td>Sat, Oct 24</td><td>10:00 AM to 2:00 PM</td><td><strong>Fall Festival</strong> at CCLT: carnival games, archery, fishing, slingshots, bounce houses and a silent auction. Free for AWAC packs. <a href="index.html#fallfest">Details</a></td><td>Camp Chief Little Turtle</td></tr>
+          <tr data-date="2026-10-24"><td>Sat, Oct 24</td><td>3:00 PM</td><td><strong>Free pack camping</strong> at CCLT through Sunday 11:00 AM. Check in at Admin from 3:00. First come, first served, and families bring all their own meals and gear.</td><td>Camp Chief Little Turtle</td></tr>
+          <tr data-date="2026-10-26"><td>Mon, Oct 26</td><td><strong>5:30 to 7:30 PM</strong></td><td><strong>October pack meeting: Family Fall Event.</strong> Come any time in the window. Pack and family members only. Dinner and concessions on site, bring money. <strong>Earlier than usual and not at the church.</strong> <a href="index.html#fallevent">Menu and details</a></td><td>Cedar Creek Produce<br>11709 Clay St, Leo, IN 46765</td></tr>
         </tbody>
       </table>
     </div>
@@ -634,10 +1061,11 @@ PAGES["calendar.html"] = (
         <tbody>
           <tr data-date="2026-11-02"><td>Mon, Nov 2</td><td></td><td class="muted">No Cub Scouts, EACS in-service day</td><td></td></tr>
           <tr data-date="2026-11-05"><td>Thu, Nov 5</td><td>7:00 PM</td><td>November committee meeting</td><td>Cedar Creek Church</td></tr>
-          <tr data-date="2026-11-09"><td>Mon, Nov 9</td><td>6:30 PM</td><td><strong>4th den meeting:</strong> Cubservation</td><td>Cedar Creek Church</td></tr>
-          <tr data-date="2026-11-16"><td>Mon, Nov 16</td><td>6:30 PM</td><td><strong>5th den meeting:</strong> Call for Citizenship</td><td>Watch BAND for the location</td></tr>
-          <tr data-date="2026-11-23"><td>Mon, Nov 23</td><td>6:30 PM</td><td><strong>November pack meeting:</strong> STEM Day and intro to the Pinewood Derby<br><span class="evt-flag">Setup and cleanup: Wolves. Flag ceremony: Bears.</span></td><td>Cedar Creek Church</td></tr>
-          <tr data-date="2026-11-30"><td>Mon, Nov 30</td><td></td><td class="muted">No Cub Scouts, extended Thanksgiving break</td><td></td></tr>
+          <tr data-date="2026-11-09"><td>Mon, Nov 9</td><td>6:30 PM</td><td><strong>4th den meeting:</strong> Cubservation, conservation and community service with Metea County Park<br><span class="evt-flag">Popcorn swap as usual</span></td><td>Cedar Creek Church</td></tr>
+          <tr data-date="2026-11-16"><td>Mon, Nov 16</td><td>6:30 PM</td><td><strong>5th den meeting:</strong> Flag Respect and Etiquette, flag ceremony and flag folding, then den time<br><span class="evt-flag">Popcorn swap as usual</span></td><td>Watch BAND for the location</td></tr>
+          <tr data-date="2026-11-23"><td>Mon, Nov 23</td><td>6:30 PM</td><td><strong>November pack meeting:</strong> Monarch Butterfly Conservation (Champions for Nature) and the first word on the Pinewood Derby<br><span class="evt-flag">Setup and cleanup: Wolves. Flag ceremony: Bears.</span></td><td>Cedar Creek Church</td></tr>
+          <tr data-date="2026-11-23"><td>Mon, Nov 23</td><td></td><td><strong>Last day of the popcorn sale.</strong> Final swap and turn-in at the pack meeting.</td><td>Cedar Creek Church</td></tr>
+          <tr data-date="2026-11-30"><td>Mon, Nov 30</td><td></td><td class="muted">No Cub Scouts, extended Thanksgiving break. A den may use the night to catch up on adventures; your den leader will say.</td><td></td></tr>
         </tbody>
       </table>
     </div>
@@ -656,15 +1084,27 @@ PAGES["calendar.html"] = (
         <caption class="visually-hidden">December 2026 and January 2027 schedule</caption>
         <thead><tr><th scope="col">Date</th><th scope="col">Time</th><th scope="col">Event</th><th scope="col">Where</th></tr></thead>
         <tbody>
+          <tr data-date="2026-12-01"><td>Tue, Dec 1</td><td></td><td class="muted">Original popcorn settle up deadline. The council granted an extension: the new deadline is <strong>Monday, December 7</strong>.</td><td></td></tr>
           <tr data-date="2026-12-03"><td>Thu, Dec 3</td><td>7:00 PM</td><td>December committee meeting</td><td>Cedar Creek Church</td></tr>
-          <tr data-date="2026-12-07"><td>Mon, Dec 7</td><td>6:30 PM</td><td><strong>6th den meeting:</strong> Camping Essentials</td><td>Cedar Creek Church</td></tr>
-          <tr data-date="2026-12-14"><td>Mon, Dec 14</td><td>6:30 PM</td><td><strong>December pack meeting:</strong> awards and Arrow of Light crossover<br><span class="evt-flag">Setup and cleanup: Lions. Flag ceremony: Arrow of Light.</span></td><td>Cedar Creek Church</td></tr>
+          <tr class="optional" data-date="2026-12-04"><td>Fri, Dec 4 to Sat, Dec 5</td><td>7:00 PM Fri to 9:00 PM Sat</td><td><span class="evt-optional">Council event, optional</span><strong>Christmas at Camp</strong>, weekend one. Overnight at the council camp. Not a pack outing; families sign up on their own if they want it.</td><td>Anthony Wayne Reservation<br>2282 W 500 S, Pleasant Lake</td></tr>
+          <tr data-date="2026-12-07"><td>Mon, Dec 7</td><td>6:30 PM</td><td><strong>6th den meeting:</strong> Camping Essentials. Three 10 minute stations: knot tying, tent setup race, s'mores and fire safety (adults run the fire). Then den work. <a href="index.html#camping-plan">Station plan</a><br><span class="evt-flag">Popcorn settle up deadline: one check per family to "Pack 3049," Scout's name on the memo line.</span></td><td>Cedar Creek Church</td></tr>
+          <tr class="optional" data-date="2026-12-11"><td>Fri, Dec 11 to Sat, Dec 12</td><td>7:00 PM Fri to 9:00 PM Sat</td><td><span class="evt-optional">Council event, optional</span><strong>Christmas at Camp</strong>, weekend two</td><td>Anthony Wayne Reservation</td></tr>
+          <tr data-date="2026-12-14"><td>Mon, Dec 14</td><td>6:30 PM</td><td><strong>December pack meeting:</strong> Arrow of Light crossover and awards<br><span class="evt-flag">Setup and cleanup: Lions. Flag ceremony: Arrow of Light.</span></td><td>Cedar Creek Church</td></tr>
+          <tr class="optional" data-date="2026-12-18"><td>Fri, Dec 18 to Sat, Dec 19</td><td>7:00 PM Fri to 9:00 PM Sat</td><td><span class="evt-optional">Council event, optional</span><strong>Christmas at Camp</strong>, weekend three</td><td>Anthony Wayne Reservation</td></tr>
           <tr data-date="2026-12-21"><td>Mon, Dec 21</td><td></td><td class="muted">No Cub Scouts, winter break</td><td></td></tr>
           <tr data-date="2026-12-28"><td>Mon, Dec 28</td><td></td><td class="muted">No Cub Scouts, winter break</td><td></td></tr>
           <tr data-date="2027-01-04"><td>Mon, Jan 4</td><td></td><td class="muted">No Cub Scouts, winter break</td><td></td></tr>
+          <tr class="optional" data-date="2027-01-09"><td>Sat, Jan 9</td><td>9:00 AM to 1:00 PM</td><td><span class="evt-optional">Council event, optional</span><strong>Pinewood Derby Car Cut-out Day.</strong> Council volunteers with saws and sanders help Scouts rough cut and shape their car, plus tips on paint, wheels and weights. Handy if you do not have tools at home.</td><td>AWAC Training Center<br>8315 W Jefferson Blvd, Fort Wayne</td></tr>
           <tr data-date="2027-01-11"><td>Mon, Jan 11</td><td>6:30 PM</td><td><strong>First den meeting of the new year</strong></td><td>Cedar Creek Church</td></tr>
         </tbody>
       </table>
+    </div>
+    <div class="callout callout--info">
+      <p><strong>About the rows marked "Council event, optional."</strong> The Anthony Wayne Area Council runs extra
+         programs that any Cub Scout family may join. They are not Pack 3049 events, nobody is expected to attend,
+         and they do not replace anything on our Monday schedule. They are listed here as options for families
+         who want more Scouting than the pack calendar offers. Sign up and pay (if there is a fee) through the council
+         directly at <a href="https://scoutingevent.com/157">scoutingevent.com/157</a>, not through the pack.</p>
     </div>
     <p class="muted">The spring calendar, including the Pinewood Derby and the Blue and Gold banquet, is published after the winter break.</p>
   </div>
@@ -688,21 +1128,15 @@ PAGES["calendar.html"] = (
         <p><a href="https://maps.google.com/?q=14701+Schwartz+Rd,+Grabill,+IN+46741">Directions</a></p>
       </div>
       <div class="card">
-        <h3>Safety Village</h3>
-        <p>1270 S Phoenix Parkway<br>Fort Wayne, IN</p>
-        <p class="muted">September pack meeting, Safety Day and bike rodeo. Bring a bike and a helmet.</p>
-        <p><a href="https://maps.google.com/?q=1270+S+Phoenix+Parkway,+Fort+Wayne,+IN">Directions</a></p>
-      </div>
-      <div class="card">
         <h3>Metea County Park</h3>
         <p>8401 Union Chapel Road<br>Fort Wayne, IN 46845</p>
-        <p class="muted">The October 5 fall hike. Dress for the weather and the mud.</p>
+        <p class="muted">The October 5 fall hike, 6:00 to 7:00 PM. Dress for the weather and the mud.</p>
         <p><a href="https://maps.google.com/?q=8401+Union+Chapel+Rd,+Fort+Wayne,+IN+46845">Directions</a></p>
       </div>
       <div class="card">
         <h3>Cedar Creek Produce</h3>
-        <p>11709 Clay Street<br>Leo-Cedarville, IN 46765</p>
-        <p class="muted">October pack meeting, Fall Family Fun.</p>
+        <p>11709 Clay Street<br>Leo, IN 46765</p>
+        <p class="muted">The October 26 Family Fall Event, 5:30 to 7:30 PM. Dinner and concessions, bring money.</p>
         <p><a href="https://maps.google.com/?q=11709+Clay+St,+Leo-Cedarville,+IN+46765">Directions</a></p>
       </div>
       <div class="card">
@@ -724,7 +1158,7 @@ PAGES["calendar.html"] = (
         <p>Every pack meeting needs a den to set up and tear down, and one to run the flag ceremony. It is a ten minute job and it teaches the Scouts more than you would expect.</p>
         <div class="rows">
           <div><span class="k">Aug 31</span><span class="v">Setup and cleanup: <strong>Arrow of Light</strong></span></div>
-          <div><span class="k">Sep 28</span><span class="v">No assignment, offsite at Safety Village</span></div>
+          <div><span class="k">Sep 28</span><span class="v">Safety Day and bike rodeo, at the church</span></div>
           <div><span class="k">Oct 26</span><span class="v">No assignment, offsite at Cedar Creek Produce</span></div>
           <div><span class="k">Nov 23</span><span class="v">Setup and cleanup: <strong>Wolves</strong><br>Flag ceremony: <strong>Bears</strong></span></div>
           <div><span class="k">Dec 14</span><span class="v">Setup and cleanup: <strong>Lions</strong><br>Flag ceremony: <strong>Arrow of Light</strong></span></div>
@@ -756,8 +1190,8 @@ PAGES["calendar.html"] = (
     <h2>Never miss a change</h2>
     <p>Den leaders post reminders and last minute changes in the BAND app first. That is where a weather cancellation shows up.</p>
     <div class="btn-row">
-      <a class="btn btn--primary" href="{band}">Join us on BAND</a>
-      <a class="btn btn--solid" href="{facebook}">Facebook group</a>
+      <a class="btn btn--primary" href="https://band.us/n/a8a0b4Jfwc2b5">Join us on BAND</a>
+      <a class="btn btn--solid" href="https://www.facebook.com/groups/784285322261671">Facebook group</a>
     </div>
     <div class="contacts">
       <div class="contacts__card">
@@ -775,14 +1209,14 @@ PAGES["calendar.html"] = (
     </div>
   </div>
 </section>
-""".replace("{band}", BAND).replace("{facebook}", FACEBOOK),
+''',
 )
 
 # ---------------------------------------------------------------- POPCORN
 PAGES["popcorn.html"] = (
-    "Popcorn Fundraiser | Cub Scout Pack 3049",
+    'Popcorn Fundraiser | Cub Scout Pack 3049',
     "How the Pack 3049 popcorn sale works: this season's dates, the full product list and prices, the four ways to sell, storefront shifts, Square card payments, free camp at $1,600, the Winner's Circle Club at $3,000, and a script for your Scout.",
-    """
+    r'''
 <section class="hero hero--page">
   <div class="wrap">
     <span class="eyebrow">Our one fundraiser</span>
@@ -790,6 +1224,64 @@ PAGES["popcorn.html"] = (
     <p class="lede">One sale, one season, and it funds nearly everything the pack does. Five straight years first in council. Here is exactly how it works.</p>
   </div>
 </section>
+<!-- POPCORN SALE UPDATE. Replace the numbers each week. Hides itself after data-until. -->
+<section class="section pu" id="update" data-until="2026-12-07">
+  <style>
+    .pu .pu__head { display:flex; flex-wrap:wrap; align-items:baseline; justify-content:space-between; gap:.4rem 1.2rem; margin-bottom:1.2rem; }
+    .pu .pu__asof { font-family:var(--mono); font-size:.72rem; font-weight:700; letter-spacing:.08em; text-transform:uppercase; color:var(--ink-soft); }
+    .pu .fact__num { font-size:2.1rem; }
+    .pu .pu__goal { margin-top:1.8rem; background:var(--white); color:var(--ink); border:2.5px solid var(--pine-800); border-radius:var(--radius); box-shadow:0 5px 0 var(--pine-800); padding:1.2rem 1.3rem; }
+    .pu .pu__goal h3 { margin:0 0 .3rem; }
+    .pu .pu__goal p { margin:.2rem 0 0; }
+    .pu .calc__bar { margin-top:1rem; }
+    .pu .pu__cols { display:grid; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); gap:1.2rem; margin-top:1.8rem; }
+  </style>
+  <div class="wrap">
+    <div class="pu__head">
+      <div>
+        <span class="eyebrow">The 2026 sale is over</span>
+        <h2 style="margin:0">How we finished</h2>
+      </div>
+      <span class="pu__asof">Final &middot; sale ended Monday, November 23</span>
+    </div>
+
+    <div class="facts">
+      <div class="fact"><div class="fact__num">$61,327</div><div class="fact__label">sold, our second best year ever</div></div>
+      <div class="fact"><div class="fact__num">37</div><div class="fact__label">families covered their Scout's year</div></div>
+      <div class="fact"><div class="fact__num">18</div><div class="fact__label">Scouts earned free summer camp</div></div>
+      <div class="fact"><div class="fact__num">5</div><div class="fact__label">families made the Winner's Circle</div></div>
+    </div>
+
+    <div class="pu__goal" style="border-color:var(--fire-500);box-shadow:0 5px 0 var(--fire-500)">
+      <h3>New deadline: settle up by Monday, December 7</h3>
+      <p>The council gave the pack an extension on our popcorn payment, which was due Friday, December 4. Our new deadline to settle
+         up is <strong>Monday, December 7</strong>. Getting checks in as early as possible still helps, since the pack pays the council
+         the full invoice. Thank you for all the hours on doorsteps, at booths and at the table. The Scouts did an amazing job.</p>
+    </div>
+
+    <div class="pu__cols">
+      <div class="card">
+        <h3>What your check covers</h3>
+        <ul class="checklist">
+          <li><strong>All the cash you collected</strong> from popcorn sales and donations.</li>
+          <li><strong>Your buyout</strong>, if your Scout sold less than $525: $300 x (525 minus sales) / 525 per Scout. The <a href="#calculator">calculator</a> below runs the math.</li>
+          <li><strong>Registration</strong>, if not yet paid in Square: $100 per Scout, less one $10 sibling discount per family and the leader discount.</li>
+          <li>Card sales already went to the pack, so do not include those.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>How to turn it in</h3>
+        <ul class="checklist">
+          <li>One check per family, payable to <strong>"Pack 3049"</strong>, with your Scout's name on the memo line.</li>
+          <li><strong>Bring it Monday, December 7</strong> to the meeting at Cedar Creek Church, or ask the Popcorn Kernel about dropping it off sooner.</li>
+          <li><strong>Checks are best</strong>, since card fees cost the pack about 3%. If a check is not possible, pay by card in Square using Popcorn Settle Up.</li>
+          <li>Not sure of your amount? Ask the Popcorn Kernel through your den leader or the <a href="https://band.us/n/a8a0b4Jfwc2b5">BAND app</a> for your family's number and a full audit.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
 
 <section class="section">
   <div class="wrap">
@@ -813,8 +1305,8 @@ PAGES["popcorn.html"] = (
           <div class="rows">
             <div><span class="k">Registration</span><span class="v">$100 per Scout, per year<small>August through April. Everyone pays this, popcorn does not cover it</small></span></div>
             <div><span class="k">True cost of a year</span><span class="v">About $376 per Scout<small>$85 national, $54 council, $15 Scout Life, about $222 pack programming</small></span></div>
-            <div><span class="k">Buyout</span><span class="v">$300 per Scout<small>Instead of selling. Or any mix of the two. Due December 1</small></span></div>
-            <div><span class="k">Sales goal</span><span class="v">$525 per Scout<small>Exactly one starter pack. Due December 1</small></span></div>
+            <div><span class="k">Buyout</span><span class="v">$300 per Scout<small>Instead of selling. Or any mix of the two. Due December 7</small></span></div>
+            <div><span class="k">Sales goal</span><span class="v">$525 per Scout<small>Exactly one starter pack. Settled by December 7</small></span></div>
             <div><span class="k">Free camp at</span><span class="v">$1,600<small>One session at CCLT, fully paid</small></span></div>
             <div><span class="k">Winner's Circle at</span><span class="v">$3,000<small>Pick a laptop, a TV, a 3D printer, and more</small></span></div>
             <div><span class="k">Scout keeps</span><span class="v">4 percent<small>Amazon gift card on their own sales</small></span></div>
@@ -920,7 +1412,7 @@ PAGES["popcorn.html"] = (
       </div>
       <div>
         <ul class="sched">
-          <li data-date="2026-12-04"><span class="when">Fri Dec 4</span><span class="what">Invoice payment due to council</span></li>
+          <li data-date="2026-12-07"><span class="when">Mon Dec 7</span><span class="what">Settle up deadline<span class="where">One check per family to Pack 3049. The council extended the payment date from Friday, December 4.</span></span></li>
           <li data-date="2026-12-07"><span class="when">Mon Dec 7</span><span class="what">Camp credit and Winner's Circle forms due</span></li>
           <li data-date="2026-12-13"><span class="when">Sun Dec 13</span><span class="what">Payouts, and Amazon gift cards to Scouts</span></li>
         </ul>
@@ -989,7 +1481,7 @@ PAGES["popcorn.html"] = (
           <li>Class A uniform</li>
         </ul>
         <div class="btn-row" style="margin-top:1.2rem">
-          <a class="btn btn--primary" href="{book}">Reserve a shift</a>
+          <a class="btn btn--primary" href="https://outlook.office365.com/book/CubScoutsPack3049Popcorn@indianatechedu.onmicrosoft.com/">Reserve a shift</a>
         </div>
       </div>
       <figure class="booking__qr">
@@ -1506,8 +1998,9 @@ PAGES["popcorn.html"] = (
     <div class="grid grid--2" style="align-items:start;margin-top:1.25rem">
       <div>
         <div class="bigevent__meta">
-          <div><span class="k">When</span><span class="v">Thursday, Friday, Saturday<small>September 10, 11 and 12. All day, all three days.</small></span></div>
-          <div><span class="k">Where</span><span class="v">The main drag<small>Directly in front of Grabill Vet Clinic</small></span></div>
+          <div><span class="k">Thursday and Friday</span><span class="v">Open all day<small>September 10 and 11, the whole time the fair is open. Gates are at 10:00 AM.</small></span></div>
+          <div><span class="k">Saturday</span><span class="v">After the parade<small>September 12, from the end of the parade until the fair closes at 9:00 PM</small></span></div>
+          <div><span class="k">Where</span><span class="v">The main drag<small>Directly in front of Grabill Veterinary Clinic, 13328 Main Street</small></span></div>
           <div><span class="k">Wear</span><span class="v">Class A<small>The full uniform. This one is a uniform event.</small></span></div>
         </div>
         <div class="btn-row" style="margin-top:1.25rem">
@@ -1526,6 +2019,24 @@ PAGES["popcorn.html"] = (
            best three days of the season.</p>
         <p class="muted">Bring a chair if you plan to stay a while. Log every sale in Square so your Scout
            gets the credit.</p>
+      </div>
+    </div>
+
+    <div class="host">
+      <div class="host__body">
+        <span class="eyebrow">Thank you to our hosts</span>
+        <h3>Grabill Veterinary Clinic</h3>
+        <p>Our booth sits on their lawn every year because a <strong>Pack 3049 family</strong> offered the
+           space. Dr. James C. Robbins and his team have cared for animals in Grabill since 1996, small and
+           large alike, dogs and cats through horses, cows, goats and sheep, with farm calls Monday through
+           Friday. Say thank you when you walk past this weekend.</p>
+        <div class="host__meta">
+          <div><span class="k">Find them</span><span class="v">13328 Main Street<small>Grabill, IN 46741</small></span></div>
+          <div><span class="k">Call</span><span class="v"><a href="tel:+12606278303">260-627-8303</a><small>Closed daily 12:30 to 1:00 PM</small></span></div>
+        </div>
+        <div class="btn-row" style="margin-top:1.1rem">
+          <a class="btn btn--solid" href="https://grabillvetclinic.com/">Visit their website</a>
+        </div>
       </div>
     </div>
   </div>
@@ -1602,7 +2113,7 @@ PAGES["popcorn.html"] = (
     <h2>Three ways to cover the program cost</h2>
     <div class="grid grid--3">
       <div class="card card--accent"><h3>Sell popcorn</h3><p>Reach the pack sales goal and your Scout's year is paid for. Order forms, storefronts, and online orders all count toward it.</p></div>
-      <div class="card card--accent"><h3>Buyout</h3><p><strong>$300</strong> instead of selling, or any combination of sales and buyout. Due December 1. No guilt, no follow up, no explanation needed. The $100 registration fee is separate and still applies.</p></div>
+      <div class="card card--accent"><h3>Buyout</h3><p><strong>$300</strong> instead of selling, or any combination of sales and buyout. Due December 7. No guilt, no follow up, no explanation needed. The $100 registration fee is separate and still applies.</p></div>
       <div class="card card--accent"><h3>Calendar fundraiser</h3><p>An alternative for families who would rather sell something other than popcorn.</p></div>
     </div>
     <div class="callout callout--info">
@@ -1666,11 +2177,24 @@ PAGES["popcorn.html"] = (
 <section class="section">
   <div class="narrow center">
     <h2>Questions about the sale?</h2>
-    <p>Ask either Co-Cubmaster, or post in the <a href="{band}">BAND app</a>, where weekly sales updates go out all season.</p>
-    <CONTACTS_HERE>
+    <p>Ask either Co-Cubmaster, or post in the <a href="https://band.us/n/a8a0b4Jfwc2b5">BAND app</a>, where weekly sales updates go out all season.</p>
+    <div class="contacts">
+      <div class="contacts__card">
+        <span class="contacts__role">Co-Cubmaster</span>
+        <div class="contacts__name">Nicole Howard</div>
+        <a href="tel:+12605572243">(260) 557-2243</a>
+        <a href="mailto:howardfamily411@gmail.com">howardfamily411@gmail.com</a>
+      </div>
+      <div class="contacts__card">
+        <span class="contacts__role">Co-Cubmaster</span>
+        <div class="contacts__name">Dan Noll</div>
+        <a href="tel:+12606025134">(260) 602-5134</a>
+        <a href="mailto:steelers6615@gmail.com">steelers6615@gmail.com</a>
+      </div>
+    </div>
   </div>
 </section>
-""".replace("{band}", BAND).replace("{book}", "https://outlook.office365.com/book/CubScoutsPack3049Popcorn@indianatechedu.onmicrosoft.com/").replace("<CONTACTS_HERE>", CONTACTS),
+''',
 )
 
 # ---------------------------------------------------------------- CAMP
@@ -2169,9 +2693,9 @@ PAGES["gallery.html"] = (
 
 # ---------------------------------------------------------------- FAQ
 PAGES["faq.html"] = (
-    "Parent Questions | Cub Scout Pack 3049",
-    "Answers to the questions new Cub Scout families ask most: cost, time commitment, uniforms, girls in Scouting, popcorn, and what happens after 5th grade.",
-    """
+    'Parent Questions | Cub Scout Pack 3049',
+    'Answers to the questions new Cub Scout families ask most: cost, time commitment, uniforms, girls in Scouting, popcorn, and what happens after 5th grade.',
+    r'''
 <section class="hero hero--page">
   <div class="wrap">
     <span class="eyebrow">Questions and answers</span>
@@ -2258,8 +2782,13 @@ PAGES["faq.html"] = (
       <p>A den is your Scout's grade level group, usually six to twelve kids, and that is where the actual work of Scouting happens. A pack meeting is every den plus every family together once a month for awards, skits, and a theme. Louder, shorter, more fun.</p>
     </div></details>
 
+    <details class="faq"><summary>What is a committee meeting, and can I come?</summary><div class="faq__body">
+      <p>Yes, come. The committee meeting is the pack's leadership meeting, Thursdays at 7:00 PM at Cedar Creek Church, and it is <strong>open to every parent in the pack, always</strong>. You do not need a role, an invitation, or a reason.</p>
+      <p>It is where the calendar gets built, where the money gets discussed, and where decisions about camp, popcorn and events actually get made. Parents who come once usually find it is the fastest way to understand how the pack works, and showing up carries no expectation that you are taking a job. Dates are on the <a href="calendar.html">calendar</a>.</p>
+    </div></details>
+
     <details class="faq"><summary>How do I find out about schedule changes?</summary><div class="faq__body">
-      <p>The <a href="{band}">BAND app</a> first, then the <a href="{facebook}">pack Facebook group</a>. Den leaders post reminders in BAND, and that is where a snow cancellation will show up.</p>
+      <p>The <a href="https://band.us/n/a8a0b4Jfwc2b5">BAND app</a> first, then the <a href="https://www.facebook.com/groups/784285322261671">pack Facebook group</a>. Den leaders post reminders in BAND, and that is where a snow cancellation will show up.</p>
     </div></details>
 
     <details class="faq"><summary>How does Scouting keep kids safe?</summary><div class="faq__body">
@@ -2289,14 +2818,14 @@ PAGES["faq.html"] = (
     </div>
   </div>
 </section>
-""".replace("{band}", BAND).replace("{facebook}", FACEBOOK),
+''',
 )
 
 # ---------------------------------------------------------------- CONTACT
 PAGES["contact.html"] = (
-    "Contact | Cub Scout Pack 3049",
-    "Get in touch with Cub Scout Pack 3049 in Leo, Indiana. Leadership, meeting location, Facebook group, BAND app, and the Anthony Wayne Scout Shop.",
-    """
+    'Contact | Cub Scout Pack 3049',
+    'Get in touch with Cub Scout Pack 3049 in Leo, Indiana. Leadership, meeting location, Facebook group, BAND app, and the Anthony Wayne Scout Shop.',
+    r'''
 <section class="hero hero--page">
   <div class="wrap">
     <span class="eyebrow">Contact</span>
@@ -2411,11 +2940,11 @@ PAGES["contact.html"] = (
   <div class="wrap">
     <h2>Stay connected</h2>
     <div class="link-tiles">
-      <a class="link-tile" href="{facebook}">
+      <a class="link-tile" href="https://www.facebook.com/groups/784285322261671">
         <strong>Facebook group</strong>
         <span>Cub Scout Pack 3049. Photos, announcements, and event reminders for pack families.</span>
       </a>
-      <a class="link-tile" href="{band}">
+      <a class="link-tile" href="https://band.us/n/a8a0b4Jfwc2b5">
         <strong>BAND app, pack group</strong>
         <span>"Cub Scouts Pack 3049" on BAND. Where den leaders post weekly reminders, sign up sheets, and last minute changes. Open the invite on your phone or desktop to join.</span>
       </a>
@@ -2533,7 +3062,7 @@ PAGES["contact.html"] = (
         <div class="role-def"><h4>Assistant Cubmaster</h4><p>Helps the Cubmaster run meetings and events, and stands in when needed.</p></div>
         <div class="role-def"><h4>Den Leader</h4><p>Leads regular meetings for one grade-level den and guides Scouts through their handbook adventures.</p></div>
         <div class="role-def"><h4>Assistant Den Leader</h4><p>Helps the den leader manage the den and supervise activities.</p></div>
-        <div class="role-def"><h4>Committee Chair</h4><p>Leads the pack committee, recruits qualified volunteers, and handles administration.</p></div>
+        <div class="role-def"><h4>Committee Chair</h4><p>Leads the pack committee, recruits qualified volunteers, and handles administration. The monthly committee meeting is open to every parent in the pack, not just people with a title.</p></div>
         <div class="role-def"><h4>Chartered Organization Representative</h4><p>The direct liaison between the pack and our sponsoring organization, American Legion Post 409. Approves every registered adult leader.</p></div>
     </div>
 
@@ -2561,7 +3090,7 @@ PAGES["contact.html"] = (
     <p><a class="btn btn--primary" href="register.html">Register a Scout</a></p>
   </div>
 </section>
-""".replace("{facebook}", FACEBOOK).replace("{band}", BAND),
+''',
 )
 
 # ---------------------------------------------------------------- REGISTER
