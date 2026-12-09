@@ -436,37 +436,50 @@ PAGES["index.html"] = (
   </div>
 </section>
 
-<section class="section section--tint" id="council-extras" data-until="2027-01-09">
+<section class="section section--tint" id="council-extras" data-until="2027-03-14">
   <div class="wrap">
     <span class="eyebrow">Optional, from the council</span>
     <h2>Extra Scouting this winter, for families who want more</h2>
     <p class="lede" style="max-width:72ch">The Anthony Wayne Area Council runs a few programs of its own over the
        winter. <strong>These are not Pack 3049 events and nobody is expected to go.</strong> Our Monday den and pack
        meetings carry on as usual. If your family is looking for a little more Scouting, here are the options. Sign up
-       with the council directly, not through the pack.</p>
+       with the council or the host directly, not through the pack.</p>
 
-    <div class="grid grid--2" style="align-items:start;margin-top:1.4rem">
-      <div class="card">
+    <div class="grid grid--3" style="align-items:start;margin-top:1.4rem">
+      <div class="card" data-until="2026-12-20">
         <span class="evt-optional">Council event, optional</span>
         <h3>Christmas at Camp</h3>
-        <p><strong>Three weekends to pick from:</strong> December 4 to 5, December 11 to 12, or December 18 to 19.
-           Each runs 7:00 PM Friday to 9:00 PM Saturday, overnight at the council's camp.</p>
-        <p>Anthony Wayne Reservation, 2282 W 500 S, Pleasant Lake, IN 46779.</p>
-        <p class="muted">The council has not yet posted the cost or program details. Check the listing before you plan on it.</p>
-        <p><a href="https://scoutingevent.com/?OrgKey=BSA157&amp;calendarID=666801">Council listing for Christmas at Camp</a></p>
+        <p><strong>Holiday light drive thru and activities</strong> at the council camp: December 11 and 12, and
+           December 18 and 19, 6:30 to 9:30 PM. Free will donations, and the money supports youth programs in
+           Northeast Indiana.</p>
+        <p>Free hot cocoa and dazzling lights. <strong>Santa Night</strong> on December 12 and 19, <strong>model
+           trains</strong> all four nights, and a <strong>Silent Night</strong> drive thru only evening on December 20.</p>
+        <p>Anthony Wayne Scout Reservation, 2282 W 500 S, Pleasant Lake, IN 46779.</p>
+        <p><a href="https://scoutingevent.com/157">Council calendar</a></p>
       </div>
-      <div class="card">
+      <div class="card" data-until="2027-01-09">
         <span class="evt-optional">Council event, optional</span>
-        <h3>Pinewood Derby Car Cut-out Day</h3>
-        <p><strong>Saturday, January 9, 9:00 AM to 1:00 PM</strong> at the AWAC Training Center, 8315 W Jefferson Blvd,
+        <h3>Pinewood Derby Car Cut Workshop</h3>
+        <p><strong>Saturday, January 9, starting at 9:00 AM</strong> at the AWAC Training Center, 8315 W Jefferson Blvd,
            Fort Wayne.</p>
-        <p>Council volunteers bring the saws and sanders and help Scouts rough cut and shape their derby car, with tips
-           on finishing, paint, wheels and weights. A good option if you do not have tools at home. Our own pack
-           Pinewood Derby is in the spring; this is just a head start on the car.</p>
-        <p><a href="https://scoutingevent.com/?OrgKey=BSA157&amp;calendarID=709115">Council listing for Cut-out Day</a></p>
+        <p>Council volunteers bring the saws and sanders and help Scouts with design ideas, rough cuts and basic
+           shaping, with tips on finishing, paint, wheels and weights. A good option if you do not have tools at home.
+           Our own pack Pinewood Derby is in the spring; this is just a head start on the car.</p>
+        <p><a href="https://scoutingevent.com/?OrgKey=BSA157&amp;calendarID=709115">Council listing for the workshop</a></p>
+      </div>
+      <div class="card" data-until="2027-03-14">
+        <span class="evt-optional">Optional family outing</span>
+        <h3>Scout Family Nights with the Komets</h3>
+        <p><strong>Sunday, January 31</strong> and <strong>Sunday, March 14</strong> (against the Kansas City Mavericks),
+           5:00 PM at the Allen County War Memorial Coliseum. Doors open at 3:45. Pick one night or come to both.</p>
+        <p>Discounted tickets for Scouts and their families: $14 upper arena, $11 fan zone, $8 upper deck, plus taxes
+           and fees. A limited edition Komets Scout patch comes free with each Scout ticket, and there is an open skate
+           for all fans after the game, so bring your skates.</p>
+        <p>Order online, or mention the Scout Night offer at the Memorial Coliseum ticket office.</p>
+        <p><a href="https://komets.com/scout-nights">Komets Scout Night tickets</a></p>
       </div>
     </div>
-    <p class="muted" style="margin-top:1.2rem">Both are also on the <a href="calendar.html">schedule page</a>, marked
+    <p class="muted" style="margin-top:1.2rem">All of these are also on the <a href="calendar.html">schedule page</a>, marked
        "Council event, optional" so they are easy to tell apart from pack events.</p>
   </div>
 </section>
@@ -1077,25 +1090,28 @@ PAGES["calendar.html"] = (
 
 <section class="section section--tint">
   <div class="wrap">
-    <span class="eyebrow">December 2026 and January 2027</span>
+    <span class="eyebrow">December 2026 to March 2027</span>
     <h2>December, then the break</h2>
     <div class="table-scroll">
       <table>
-        <caption class="visually-hidden">December 2026 and January 2027 schedule</caption>
+        <caption class="visually-hidden">December 2026 to March 2027 schedule</caption>
         <thead><tr><th scope="col">Date</th><th scope="col">Time</th><th scope="col">Event</th><th scope="col">Where</th></tr></thead>
         <tbody>
           <tr data-date="2026-12-01"><td>Tue, Dec 1</td><td></td><td class="muted">Original popcorn settle up deadline. The council granted an extension: the new deadline is <strong>Monday, December 7</strong>.</td><td></td></tr>
           <tr data-date="2026-12-03"><td>Thu, Dec 3</td><td>7:00 PM</td><td>December committee meeting</td><td>Cedar Creek Church</td></tr>
-          <tr class="optional" data-date="2026-12-04"><td>Fri, Dec 4 to Sat, Dec 5</td><td>7:00 PM Fri to 9:00 PM Sat</td><td><span class="evt-optional">Council event, optional</span><strong>Christmas at Camp</strong>, weekend one. Overnight at the council camp. Not a pack outing; families sign up on their own if they want it.</td><td>Anthony Wayne Reservation<br>2282 W 500 S, Pleasant Lake</td></tr>
+          <tr class="optional" data-date="2026-12-04"><td>Fri, Dec 4 to Sat, Dec 5</td><td></td><td><span class="evt-optional">Council event, optional</span><strong>Christmas at Camp</strong> craft bazaar. Not a pack outing.</td><td>Anthony Wayne Scout Reservation<br>2282 W 500 S, Pleasant Lake</td></tr>
           <tr data-date="2026-12-07"><td>Mon, Dec 7</td><td>6:30 PM</td><td><strong>6th den meeting:</strong> Camping Essentials. Three 10 minute stations: knot tying, tent setup race, s'mores and fire safety (adults run the fire). Then den work. <a href="index.html#camping-plan">Station plan</a><br><span class="evt-flag">Popcorn settle up deadline: one check per family to "Pack 3049," Scout's name on the memo line.</span></td><td>Cedar Creek Church</td></tr>
-          <tr class="optional" data-date="2026-12-11"><td>Fri, Dec 11 to Sat, Dec 12</td><td>7:00 PM Fri to 9:00 PM Sat</td><td><span class="evt-optional">Council event, optional</span><strong>Christmas at Camp</strong>, weekend two</td><td>Anthony Wayne Reservation</td></tr>
+          <tr class="optional" data-date="2026-12-11"><td>Fri, Dec 11 and Sat, Dec 12</td><td>6:30 to 9:30 PM</td><td><span class="evt-optional">Council event, optional</span><strong>Christmas at Camp</strong>, holiday light drive thru and activities. Free will donations, free hot cocoa, model trains, and Santa Night on Saturday. Not a pack outing; families go on their own.</td><td>Anthony Wayne Scout Reservation<br>2282 W 500 S, Pleasant Lake</td></tr>
           <tr data-date="2026-12-14"><td>Mon, Dec 14</td><td>6:30 PM</td><td><strong>December pack meeting:</strong> Arrow of Light crossover and awards<br><span class="evt-flag">Setup and cleanup: Lions. Flag ceremony: Arrow of Light.</span></td><td>Cedar Creek Church</td></tr>
-          <tr class="optional" data-date="2026-12-18"><td>Fri, Dec 18 to Sat, Dec 19</td><td>7:00 PM Fri to 9:00 PM Sat</td><td><span class="evt-optional">Council event, optional</span><strong>Christmas at Camp</strong>, weekend three</td><td>Anthony Wayne Reservation</td></tr>
+          <tr class="optional" data-date="2026-12-18"><td>Fri, Dec 18 and Sat, Dec 19</td><td>6:30 to 9:30 PM</td><td><span class="evt-optional">Council event, optional</span><strong>Christmas at Camp</strong>, holiday light drive thru and activities. Model trains, and Santa Night on Saturday.</td><td>Anthony Wayne Scout Reservation</td></tr>
+          <tr class="optional" data-date="2026-12-20"><td>Sun, Dec 20</td><td></td><td><span class="evt-optional">Council event, optional</span><strong>Christmas at Camp: Silent Night</strong>, drive thru only.</td><td>Anthony Wayne Scout Reservation</td></tr>
           <tr data-date="2026-12-21"><td>Mon, Dec 21</td><td></td><td class="muted">No Cub Scouts, winter break</td><td></td></tr>
           <tr data-date="2026-12-28"><td>Mon, Dec 28</td><td></td><td class="muted">No Cub Scouts, winter break</td><td></td></tr>
           <tr data-date="2027-01-04"><td>Mon, Jan 4</td><td></td><td class="muted">No Cub Scouts, winter break</td><td></td></tr>
-          <tr class="optional" data-date="2027-01-09"><td>Sat, Jan 9</td><td>9:00 AM to 1:00 PM</td><td><span class="evt-optional">Council event, optional</span><strong>Pinewood Derby Car Cut-out Day.</strong> Council volunteers with saws and sanders help Scouts rough cut and shape their car, plus tips on paint, wheels and weights. Handy if you do not have tools at home.</td><td>AWAC Training Center<br>8315 W Jefferson Blvd, Fort Wayne</td></tr>
+          <tr class="optional" data-date="2027-01-09"><td>Sat, Jan 9</td><td>Starts 9:00 AM</td><td><span class="evt-optional">Council event, optional</span><strong>Pinewood Derby Car Cut Workshop.</strong> Council volunteers with saws and sanders help Scouts rough cut and shape their car, plus tips on paint, wheels and weights. Handy if you do not have tools at home.</td><td>AWAC Training Center<br>8315 W Jefferson Blvd, Fort Wayne</td></tr>
           <tr data-date="2027-01-11"><td>Mon, Jan 11</td><td>6:30 PM</td><td><strong>First den meeting of the new year</strong></td><td>Cedar Creek Church</td></tr>
+          <tr class="optional" data-date="2027-01-31"><td>Sun, Jan 31</td><td>5:00 PM</td><td><span class="evt-optional">Optional family outing</span><strong>Komets Scout Family Night #1.</strong> Discounted tickets for Scouts and families, a free Komets Scout patch with each Scout ticket, and an open skate after the game. <a href="https://komets.com/scout-nights">Tickets</a></td><td>Allen County War Memorial Coliseum</td></tr>
+          <tr class="optional" data-date="2027-03-14"><td>Sun, Mar 14</td><td>5:00 PM</td><td><span class="evt-optional">Optional family outing</span><strong>Komets Scout Family Night #2</strong>, against the Kansas City Mavericks. Same Scout offer as January 31. <a href="https://komets.com/scout-nights">Tickets</a></td><td>Allen County War Memorial Coliseum</td></tr>
         </tbody>
       </table>
     </div>
@@ -1104,7 +1120,7 @@ PAGES["calendar.html"] = (
          programs that any Cub Scout family may join. They are not Pack 3049 events, nobody is expected to attend,
          and they do not replace anything on our Monday schedule. They are listed here as options for families
          who want more Scouting than the pack calendar offers. Sign up and pay (if there is a fee) through the council
-         directly at <a href="https://scoutingevent.com/157">scoutingevent.com/157</a>, not through the pack.</p>
+         directly at <a href="https://scoutingevent.com/157">scoutingevent.com/157</a>, not through the pack. Rows marked "Optional family outing" are run by the host, such as the Komets, and tickets come from them.</p>
     </div>
     <p class="muted">The spring calendar, including the Pinewood Derby and the Blue and Gold banquet, is published after the winter break.</p>
   </div>
