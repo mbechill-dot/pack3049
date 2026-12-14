@@ -1264,6 +1264,43 @@ PAGES["popcorn.html"] = (
     <p class="lede">One sale, one season, and it funds nearly everything the pack does. Five straight years first in council. Here is exactly how it works.</p>
   </div>
 </section>
+<!-- POPCORN FINAL RESULTS. Shows once the settle up deadline has passed. -->
+<section class="section pu" id="results" data-from="2026-12-08">
+  <!-- Own copy of the .pu styles: the weekly update section above carries the same block but removes itself. -->
+  <style>
+    .pu .pu__head { display:flex; flex-wrap:wrap; align-items:baseline; justify-content:space-between; gap:.4rem 1.2rem; margin-bottom:1.2rem; }
+    .pu .pu__asof { font-family:var(--mono); font-size:.72rem; font-weight:700; letter-spacing:.08em; text-transform:uppercase; color:var(--ink-soft); }
+    .pu .fact__num { font-size:2.1rem; }
+    .pu .pu__goal { margin-top:1.8rem; background:var(--white); color:var(--ink); border:2.5px solid var(--pine-800); border-radius:var(--radius); box-shadow:0 5px 0 var(--pine-800); padding:1.2rem 1.3rem; }
+    .pu .pu__goal h3 { margin:0 0 .3rem; }
+    .pu .pu__goal p { margin:.2rem 0 0; }
+    .pu .calc__bar { margin-top:1rem; }
+    .pu .pu__cols { display:grid; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); gap:1.2rem; margin-top:1.8rem; }
+  </style>
+  <div class="wrap">
+    <div class="pu__head">
+      <div>
+        <span class="eyebrow">The 2026 sale is over</span>
+        <h2 style="margin:0">How we finished</h2>
+      </div>
+      <span class="pu__asof">Final &middot; sale ended Monday, November 23</span>
+    </div>
+    <div class="facts">
+      <div class="fact"><div class="fact__num">$61,327</div><div class="fact__label">sold, our second best year ever</div></div>
+      <div class="fact"><div class="fact__num">37</div><div class="fact__label">families covered their Scout's year</div></div>
+      <div class="fact"><div class="fact__num">18</div><div class="fact__label">Scouts earned free summer camp</div></div>
+      <div class="fact"><div class="fact__num">5</div><div class="fact__label">families made the Winner's Circle</div></div>
+    </div>
+    <div class="pu__goal">
+      <h3>Thank you, Pack 3049</h3>
+      <p>Every hour on a doorstep, at a booth or behind the table paid for a year of Scouting. The sale and the settle up are
+         now closed. Questions about your family's account? Ask the Popcorn Kernel through your den leader or the
+         <a href="https://band.us/n/a8a0b4Jfwc2b5">BAND app</a>. The rest of this page explains how the sale works, and it
+         will be updated before the 2027 season starts.</p>
+    </div>
+  </div>
+</section>
+
 <!-- POPCORN SALE UPDATE. Replace the numbers each week. Hides itself after data-until. -->
 <section class="section pu" id="update" data-until="2026-12-07">
   <style>
@@ -1345,8 +1382,8 @@ PAGES["popcorn.html"] = (
           <div class="rows">
             <div><span class="k">Registration</span><span class="v">$100 per Scout, per year<small>August through April. Everyone pays this, popcorn does not cover it</small></span></div>
             <div><span class="k">True cost of a year</span><span class="v">About $376 per Scout<small>$85 national, $54 council, $15 Scout Life, about $222 pack programming</small></span></div>
-            <div><span class="k">Buyout</span><span class="v">$300 per Scout<small>Instead of selling. Or any mix of the two. Due December 7</small></span></div>
-            <div><span class="k">Sales goal</span><span class="v">$525 per Scout<small>Exactly one starter pack. Settled by December 7</small></span></div>
+            <div><span class="k">Buyout</span><span class="v">$300 per Scout<small>Instead of selling. Or any mix of the two. Due at settle up</small></span></div>
+            <div><span class="k">Sales goal</span><span class="v">$525 per Scout<small>Exactly one starter pack</small></span></div>
             <div><span class="k">Free camp at</span><span class="v">$1,600<small>One session at CCLT, fully paid</small></span></div>
             <div><span class="k">Winner's Circle at</span><span class="v">$3,000<small>Pick a laptop, a TV, a 3D printer, and more</small></span></div>
             <div><span class="k">Scout keeps</span><span class="v">4 percent<small>Amazon gift card on their own sales</small></span></div>
@@ -2153,7 +2190,7 @@ PAGES["popcorn.html"] = (
     <h2>Three ways to cover the program cost</h2>
     <div class="grid grid--3">
       <div class="card card--accent"><h3>Sell popcorn</h3><p>Reach the pack sales goal and your Scout's year is paid for. Order forms, storefronts, and online orders all count toward it.</p></div>
-      <div class="card card--accent"><h3>Buyout</h3><p><strong>$300</strong> instead of selling, or any combination of sales and buyout. Due December 7. No guilt, no follow up, no explanation needed. The $100 registration fee is separate and still applies.</p></div>
+      <div class="card card--accent"><h3>Buyout</h3><p><strong>$300</strong> instead of selling, or any combination of sales and buyout, due at settle up. No guilt, no follow up, no explanation needed. The $100 registration fee is separate and still applies.</p></div>
       <div class="card card--accent"><h3>Calendar fundraiser</h3><p>An alternative for families who would rather sell something other than popcorn.</p></div>
     </div>
     <div class="callout callout--info">
