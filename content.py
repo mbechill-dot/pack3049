@@ -61,6 +61,54 @@ PAGES["index.html"] = (
     'Cub Scout Pack 3049 | Leo, Indiana',
     'Cub Scout Pack 3049 in Leo, Indiana. Kindergarten through 5th grade boys and girls. Den meetings Mondays at 6:30 PM at Cedar Creek Church.',
     r'''
+<!-- TONIGHT: Crossover and Awards. Shows on December 14 only, above everything else. -->
+<section class="section section--pine tonight" id="tonight" data-from="2026-12-14" data-until="2026-12-14">
+  <div class="wrap">
+    <div class="bigevent tonight__card">
+      <span class="tonight__tag">Tonight &middot; December 14</span>
+      <h2 class="tonight__title">Arrow of Light Crossover and Awards Ceremony</h2>
+      <p class="lede" style="max-width:70ch">One of the biggest nights of the Scouting year. Our Arrow of Light Scouts cross over to
+         Scouts BSA, and we celebrate what every Scout in the pack has earned this fall. Bring the whole family and come cheer
+         them on.</p>
+      <div class="bigevent__meta">
+        <div><span class="k">When</span><span class="v">Tonight, 6:30 PM<small>Our December pack meeting</small></span></div>
+        <div><span class="k">Where</span><span class="v">Cedar Creek Church<small>12606 Leo Road, Fort Wayne</small></span></div>
+        <div><span class="k">Wear</span><span class="v">Class A uniform<small>Dress your best for the photos</small></span></div>
+        <div><span class="k">Who</span><span class="v">The whole family<small>Grandparents and family are welcome</small></span></div>
+      </div>
+      <div class="grid grid--2" style="align-items:start;gap:1.2rem 2.4rem">
+        <div>
+          <h3 style="margin:0 0 .6rem">What to expect tonight</h3>
+          <ol class="steps">
+            <li><strong>Summer camp awards.</strong> Extra adventure loops and pins earned at camp, plus a first look at this summer's camp.</li>
+            <li><strong>Den awards.</strong> Lions, Tigers, Wolves, Bears and Webelos. Each den leader shares what the den did this fall, then
+                calls every Scout forward to receive their awards.</li>
+            <li><strong>The Arrow of Light Crossover.</strong> Our 10 Arrow of Light Scouts take their first step on the trail to Eagle.
+                Leaders share the twelve points of the Scout Law, each Scout crosses the bridge from Pack 3049 into a Scouts BSA troop,
+                and Troop 2 welcomes its new members with a new neckerchief.</li>
+            <li><strong>The Scout Oath, together.</strong> Our new Scouts say it for the first time as members of Scouts BSA.</li>
+            <li><strong>Celebration with cake!</strong></li>
+          </ol>
+        </div>
+        <div>
+          <h3 style="margin:0 0 .6rem">Good to know</h3>
+          <ul class="checklist checklist--yes">
+            <li><strong>Arrow of Light parents:</strong> you will be invited to the front to meet your Scout at the end of the bridge, where
+                they will present you with your final Cub Scout Parent Pin. Have someone ready with a camera.</li>
+            <li><strong>Winter weather:</strong> rain may turn to snow tonight. Please allow extra travel time and drive safely.</li>
+            <li><strong>See the kayaks:</strong> our two kayaks for Camp Chief Little Turtle, Serenity and Firefly, will be on display.</li>
+            <li><strong>Den duties:</strong> Lions handle setup and cleanup, and Arrow of Light runs the flag ceremony.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="btn-row" style="margin-top:1.4rem">
+        <a class="btn btn--primary" href="https://maps.google.com/?q=12606+Leo+Rd,+Fort+Wayne,+IN+46845">Directions to Cedar Creek Church</a>
+        <a class="btn btn--solid" href="kayaks.html">See the kayak gift</a>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="hero">
   <div class="wrap">
     <span class="eyebrow">Leo, Indiana &middot; Pokagon District</span>

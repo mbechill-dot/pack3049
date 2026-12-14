@@ -167,7 +167,16 @@ BANNER = """<div class="eventbar" data-until="2026-11-09">  <!-- This Monday: Cu
     <a class="eventbar__cta" href="kayaks.html#give">Ways to give</a>
   </div>
 </div>
-<div class="eventbar eventbar--quiet" data-from="2026-12-08" data-until="2026-12-31">  <!-- Volunteer roles, back after the popcorn settle up -->
+<div class="eventbar eventbar--quiet" data-from="2026-12-08" data-until="2026-12-13">  <!-- Volunteer roles, back after the popcorn settle up -->
+  <div class="wrap">
+    <span class="eventbar__tag">Pack 3049 needs you</span>
+    <p class="eventbar__text">Key volunteer roles are open: Popcorn Kernel, Committee Chair, Co-Cubmaster, Pinewood Derby and more
+      <span>No experience needed, help getting started, most jobs shared. Contact Nicole Howard,
+      Co-Cubmaster, or ask any leader on a Monday.</span></p>
+    <a class="eventbar__cta" href="index.html#volunteer">See the roles</a>
+  </div>
+</div>
+<div class="eventbar eventbar--quiet" data-from="2026-12-15" data-until="2026-12-31">  <!-- Volunteer roles, resumes after the crossover -->
   <div class="wrap">
     <span class="eventbar__tag">Pack 3049 needs you</span>
     <p class="eventbar__text">Key volunteer roles are open: Popcorn Kernel, Committee Chair, Co-Cubmaster, Pinewood Derby and more
