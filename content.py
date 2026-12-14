@@ -13,7 +13,7 @@ BAND_CAMP = "https://www.band.us/n/a3a3bacae6h2c"  # summer camp chat, camp page
 ORDER = [
     "index.html", "join.html", "calendar.html", "popcorn.html",
     "camp.html", "gallery.html", "faq.html", "contact.html",
-    "register.html", "404.html",
+    "register.html", "404.html", "kayaks.html",
 ]
 
 CONTACTS = """<div class="contacts">
@@ -244,6 +244,30 @@ PAGES["index.html"] = (
   </div>
 </section>
 
+<section class="section section--tint" id="kayak-gift">
+  <div class="wrap">
+    <div class="grid grid--2" style="align-items:center">
+      <div>
+        <span class="eyebrow">A gift to Camp Chief Little Turtle</span>
+        <h2>Two kayaks for the CCLT waterfront</h2>
+        <p>Pack 3049 is giving two tandem kayaks, <strong>Serenity</strong> and <strong>Firefly</strong>, to Camp Chief
+           Little Turtle so future Scouts can enjoy the water for years to come.<span data-until="2026-12-14"> See them at the Crossover and Awards
+           Ceremony on <strong>Monday, December 14 at 6:30 PM</strong> at Cedar Creek Church.</span><span data-from="2026-12-15"> They were on display
+           at our Crossover and Awards Ceremony on December 14 and are headed to camp.</span></p>
+        <div class="calc__bar kayak-bar" role="img" aria-label="__KAYAK_RAISED__ raised of __KAYAK_TOTAL__"><i style="width:__KAYAK_PCT__%"></i></div>
+        <div class="calc__scale"><span>__KAYAK_RAISED__ raised</span><span>__KAYAK_REMAINING__ to go</span></div>
+        <div class="btn-row" style="margin-top:1.3rem">
+          <a class="btn btn--primary" href="kayaks.html">See the kayak gift</a>
+          <a class="btn btn--solid" href="kayaks.html#give">Help us finish it</a>
+        </div>
+      </div>
+      <div>
+        __KAYAK_ART__
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="section" id="meetings" data-until="2026-12-14">
   <div class="wrap">
     <div class="bigevent">
@@ -269,8 +293,8 @@ PAGES["index.html"] = (
                 <tr data-date="2026-11-16"><td><strong>Nov 16</strong></td><td><strong>Flag Respect and Etiquette</strong></td><td>First 20 minutes: flag ceremony and flag folding. Then den specific choice. <strong>Watch BAND for the location.</strong></td></tr>
                 <tr data-date="2026-11-23"><td><strong>Nov 23</strong></td><td><strong>Monarch Butterfly Conservation</strong><br><span class="muted">Champions for Nature, pack meeting</span></td><td>Flag ceremony and announcements, including the first word on the <strong>Pinewood Derby</strong>. Dens choose a work day, a planning day, or start a habitat project. Also the <strong>last day of the popcorn sale</strong>.</td></tr>
                 <tr data-date="2026-11-30"><td><strong>Nov 30</strong></td><td><strong>No Cub Scouts</strong><br><span class="muted">Extended Thanksgiving break</span></td><td>No pack meeting, so leaders can be with family. A den may use the night to catch up on adventures; your den leader will say if yours is meeting.</td></tr>
-                <tr data-date="2026-12-07"><td><strong>Dec 7</strong></td><td><strong>Camping Essentials</strong></td><td>Three hands on stations, 10 minutes each: <strong>knot tying</strong>, a <strong>tent setup race</strong>, and <strong>s'mores with fire safety</strong> (an adult leader lights and tends the fire). Then 15 to 20 minutes of den work on the Camping Adventure. <a href="#camping-plan">See the station plan</a>.</td></tr>
-                <tr data-date="2026-12-14"><td><strong>Dec 14</strong></td><td><strong>Arrow of Light Crossover and Awards</strong><br><span class="muted">Pack meeting</span></td><td>Celebrate our Arrow of Light Scouts as they cross over to Scouts BSA, and recognize the fall's achievements and awards. Bring the whole family.</td></tr>
+                <tr data-date="2026-12-07"><td><strong>Dec 7</strong></td><td><strong>Camping Essentials</strong></td><td>Three hands on stations, 10 minutes each: <strong>knot tying</strong>, a <strong>tent setup race</strong>, and <strong>s'mores with fire safety</strong> (an adult leader lights and tends the fire). Then 15 to 20 minutes of den work on the Camping Adventure.<span data-until="2026-12-07"> <a href="#camping-plan">See the station plan</a>.</span></td></tr>
+                <tr data-date="2026-12-14"><td><strong>Dec 14</strong></td><td><strong>Arrow of Light Crossover and Awards</strong><br><span class="muted">Pack meeting</span></td><td>Celebrate our Arrow of Light Scouts as they cross over to Scouts BSA, and recognize the fall's achievements and awards. Dress your best in Class A uniforms; grandparents and family are welcome. Our two kayaks for Camp Chief Little Turtle will be on display. <a href="kayaks.html">About the gift</a>.</td></tr>
               </tbody>
             </table>
           </div>
@@ -1102,7 +1126,7 @@ PAGES["calendar.html"] = (
           <tr class="optional" data-date="2026-12-04"><td>Fri, Dec 4 to Sat, Dec 5</td><td></td><td><span class="evt-optional">Council event, optional</span><strong>Christmas at Camp</strong> craft bazaar. Not a pack outing.</td><td>Anthony Wayne Scout Reservation<br>2282 W 500 S, Pleasant Lake</td></tr>
           <tr data-date="2026-12-07"><td>Mon, Dec 7</td><td>6:30 PM</td><td><strong>6th den meeting:</strong> Camping Essentials. Three 10 minute stations: knot tying, tent setup race, s'mores and fire safety (adults run the fire). Then den work. <a href="index.html#camping-plan">Station plan</a><br><span class="evt-flag">Popcorn settle up deadline: one check per family to "Pack 3049," Scout's name on the memo line.</span></td><td>Cedar Creek Church</td></tr>
           <tr class="optional" data-date="2026-12-11"><td>Fri, Dec 11 and Sat, Dec 12</td><td>6:30 to 9:30 PM</td><td><span class="evt-optional">Council event, optional</span><strong>Christmas at Camp</strong>, holiday light drive thru and activities. Free will donations, free hot cocoa, model trains, and Santa Night on Saturday. Not a pack outing; families go on their own.</td><td>Anthony Wayne Scout Reservation<br>2282 W 500 S, Pleasant Lake</td></tr>
-          <tr data-date="2026-12-14"><td>Mon, Dec 14</td><td>6:30 PM</td><td><strong>December pack meeting:</strong> Arrow of Light crossover and awards<br><span class="evt-flag">Setup and cleanup: Lions. Flag ceremony: Arrow of Light.</span></td><td>Cedar Creek Church</td></tr>
+          <tr data-date="2026-12-14"><td>Mon, Dec 14</td><td>6:30 PM</td><td><strong>Crossover and Awards Ceremony</strong> (December pack meeting): Arrow of Light crossover and awards. Our two kayaks for Camp Chief Little Turtle will be on display. <a href="kayaks.html">About the gift</a> Dress your best in Class A uniforms; grandparents and family are welcome.<br><span class="evt-flag">Setup and cleanup: Lions. Flag ceremony: Arrow of Light.</span></td><td>Cedar Creek Church</td></tr>
           <tr class="optional" data-date="2026-12-18"><td>Fri, Dec 18 and Sat, Dec 19</td><td>6:30 to 9:30 PM</td><td><span class="evt-optional">Council event, optional</span><strong>Christmas at Camp</strong>, holiday light drive thru and activities. Model trains, and Santa Night on Saturday.</td><td>Anthony Wayne Scout Reservation</td></tr>
           <tr class="optional" data-date="2026-12-20"><td>Sun, Dec 20</td><td></td><td><span class="evt-optional">Council event, optional</span><strong>Christmas at Camp: Silent Night</strong>, drive thru only.</td><td>Anthony Wayne Scout Reservation</td></tr>
           <tr data-date="2026-12-21"><td>Mon, Dec 21</td><td></td><td class="muted">No Cub Scouts, winter break</td><td></td></tr>
@@ -3202,6 +3226,314 @@ PAGES["register.html"] = (
 </section>
 """.replace("<CONTACTS_HERE>", CONTACTS),
 )
+
+# ---------------------------------------------------------------- KAYAKS
+# The kayak gift to Camp Chief Little Turtle.
+# UPDATE THESE AS GIFTS COME IN, then run:  python3 build.py
+# Only combined totals go on the site. Never a single gift, never a donor's name
+# (the one exception is the sponsor card for Earth Adventures Unlimited below).
+KAYAK_TOTAL = 2399.98       # what both kayaks cost, the bar's finish line
+KAYAK_RAISED = 1839.98      # combined donations received so far
+KAYAK_REMAINING = 560.00    # still needed (KAYAK_TOTAL minus KAYAK_RAISED)
+# TODO: paste the Square donation link between the quotes when it is ready.
+# This is the Square Payment Link (Donation type) for outside donors. When set, the page shows a
+# "Give online with Square" button and a QR code. Left empty, outside donors are sent to the pledge form.
+DONATE_URL = ""   # one "any amount" Square link, if one is ever made (not used while DONATE_LINKS is set)
+# Square Payment Links for outside donors, one per amount (created Dec 14, 2026, item "2026 Kayak Gift",
+# no tax). Each link can be reused by any number of donors.
+DONATE_LINKS = [
+    (5,   "https://square.link/u/K2eZv3IL"),
+    (10,  "https://square.link/u/os989Yir"),
+    (25,  "https://square.link/u/D9dC8B8Q"),
+    (50,  "https://square.link/u/MZ6pWJoO"),
+    (100, "https://square.link/u/ilxEglWK"),
+    (250, "https://square.link/u/8kuUiaDh"),
+]
+# TODO: the name of the kayak donation item in Square, exactly as families will see it
+# (for example "Kayak Gift"). Left empty, the page just says "the kayak donation item".
+KAYAK_SQUARE_ITEM = "2026 Kayak Gift"
+# TODO: paste the Apps Script web app URL (ends in /exec) for the pledge form.
+# Pledges are emailed to the pack inbox. Left empty, the form shows but cannot be sent.
+PLEDGE_FORM_URL = ""
+
+assert round(KAYAK_RAISED + KAYAK_REMAINING, 2) == round(KAYAK_TOTAL, 2), (
+    "Kayak numbers do not add up: KAYAK_RAISED + KAYAK_REMAINING must equal KAYAK_TOTAL")
+
+
+def _usd(x):
+    return "${:,.2f}".format(x)
+
+
+_KAYAK_PCT = max(0, min(100, round(100 * KAYAK_RAISED / KAYAK_TOTAL)))
+
+def _qr_svg(url):
+    """Inline SVG QR code for the donation link, made at build time. If the qrcode
+    library is missing, the page simply shows the button without a QR code."""
+    try:
+        import io
+        import qrcode
+        import qrcode.image.svg
+    except ImportError:
+        return ''
+    img = qrcode.make(url, image_factory=qrcode.image.svg.SvgPathImage, box_size=10, border=2)
+    buf = io.BytesIO()
+    img.save(buf)
+    svg = buf.getvalue().decode("utf-8")
+    svg = svg[svg.index("<svg"):]
+    svg = svg.replace("<svg ", '<svg role="img" aria-label="QR code for the online kayak gift link" ', 1)
+    return svg
+
+
+# The card for friends, family, businesses and anyone without a pack Square login.
+if DONATE_LINKS:
+    _amts = "\n".join('            <a class="amt" href="%s">$%d</a>' % (u, a) for a, u in DONATE_LINKS)
+    _OUTSIDE_GIVE = (
+        '<div class="give-online" id="give-online">\n'
+        '          <h3>Friends, family and supporters: give online</h3>\n'
+        '          <p>No Square account needed. Tap an amount, then pay with any card, Apple Pay or Google Pay.</p>\n'
+        '          <div class="amt-row">\n' + _amts + '\n          </div>\n'
+        '          <p class="muted">Want to give a different amount? Combine a few, <a href="#pledge">leave a pledge</a>, '
+        'or make a check out to <strong>Pack 3049</strong>.</p>\n'
+        '        </div>')
+    _HOW_ONLINE = '<option>Online with a card</option>\n              '
+elif DONATE_URL:
+    _OUTSIDE_GIVE = (
+        '<div class="give-online">\n'
+        '          <h3>Friends, family and supporters: give online</h3>\n'
+        '          <p>No Square account needed. Pay with any card, Apple Pay or Google Pay, for any amount you choose.</p>\n'
+        '          <div class="give-online__row">\n'
+        '            <a class="btn btn--primary" href="%s">Give online with Square</a>\n'
+        '            <figure class="give-online__qr">%s<figcaption>Or scan with your phone camera</figcaption></figure>\n'
+        '          </div>\n'
+        '        </div>' % (DONATE_URL, _qr_svg(DONATE_URL)))
+    _HOW_ONLINE = '<option>Online with a card</option>\n              '
+else:
+    # No public link yet: no "Coming soon" button. Outside donors are pointed to the
+    # pledge form and to giving by check instead.
+    _OUTSIDE_GIVE = (
+        '<div>\n'
+        '          <h3>Friends, family and supporters</h3>\n'
+        '          <p>Not part of the pack but want to help? <a href="#pledge">Leave a pledge</a> and a leader will '
+        'follow up with an easy way to give, or make a check out to <strong>Pack 3049</strong> and hand it to any '
+        'pack leader.</p>\n'
+        '        </div>')
+    _HOW_ONLINE = ''
+
+
+_SQUARE_ITEM_TEXT = ('the <strong>%s</strong> item' % KAYAK_SQUARE_ITEM) if KAYAK_SQUARE_ITEM else 'the kayak donation item'
+
+# The pledge form posts to the Apps Script, which emails the pack inbox. Until
+# PLEDGE_FORM_URL is set, the form is shown but switched off.
+if PLEDGE_FORM_URL:
+    _PLEDGE_OPEN, _PLEDGE_ACTION = '', PLEDGE_FORM_URL
+    _PLEDGE_SUBMIT = '<button class="btn btn--primary" type="submit">Send my pledge</button>'
+else:
+    _PLEDGE_OPEN, _PLEDGE_ACTION = ' disabled', '#'
+    _PLEDGE_SUBMIT = ('<span class="btn btn--soon" aria-disabled="true">Send my pledge'
+                      '<small>Pledge form opens soon</small></span>')
+
+# Two tandem kayaks on the water, drawn in the site palette.
+KAYAK_ART = """<svg class="kayak-art" viewBox="0 0 520 300" role="img" aria-labelledby="kayak-art-t">
+  <title id="kayak-art-t">Two tandem kayaks named Serenity and Firefly, side by side on calm water</title>
+  <rect x="0" y="0" width="520" height="300" rx="22" fill="#eafafb"/>
+  <circle cx="420" cy="70" r="34" fill="#ffc93c"/>
+  <path d="M0 150 L70 92 L120 128 L190 70 L262 138 L320 104 L392 150 L460 112 L520 146 L520 172 L0 172 Z" fill="#1a4530"/>
+  <path d="M0 160 L52 122 L96 150 L150 112 L214 160 L280 128 L338 160 L410 132 L470 160 L520 150 L520 180 L0 180 Z" fill="#123021"/>
+  <rect x="0" y="172" width="520" height="128" fill="#b6ecf0"/>
+  <g stroke="#ffffff" stroke-width="3" stroke-linecap="round" opacity=".75">
+    <line x1="40" y1="276" x2="96" y2="276"/><line x1="402" y1="282" x2="470" y2="282"/>
+    <line x1="236" y1="288" x2="290" y2="288"/>
+  </g>
+  <g>
+    <path d="M40 210 C120 192 330 192 430 206 C350 228 130 230 40 210 Z" fill="#ff6b35"/>
+    <path d="M60 210 C150 198 320 198 410 207" fill="none" stroke="#b83c07" stroke-width="2"/>
+    <ellipse cx="170" cy="207" rx="26" ry="7" fill="#123021"/>
+    <ellipse cx="300" cy="207" rx="26" ry="7" fill="#123021"/>
+    <text x="235" y="223" text-anchor="middle" font-family="Fredoka, sans-serif" font-weight="600" font-size="15" fill="#123021">SERENITY</text>
+  </g>
+  <g>
+    <path d="M90 252 C170 234 380 234 480 248 C400 270 180 272 90 252 Z" fill="#ffc93c"/>
+    <path d="M110 252 C200 240 370 240 460 249" fill="none" stroke="#d9a308" stroke-width="2"/>
+    <ellipse cx="220" cy="249" rx="26" ry="7" fill="#123021"/>
+    <ellipse cx="350" cy="249" rx="26" ry="7" fill="#123021"/>
+    <text x="285" y="265" text-anchor="middle" font-family="Fredoka, sans-serif" font-weight="600" font-size="15" fill="#123021">FIREFLY</text>
+  </g>
+</svg>"""
+
+PAGES["kayaks.html"] = (
+    "Kayak Gift to Camp Chief Little Turtle | Cub Scout Pack 3049",
+    "Cub Scout Pack 3049 is giving two tandem kayaks, Serenity and Firefly, to Camp Chief Little Turtle for the waterfront program. Help us finish the gift.",
+    """
+<section class="hero hero--page">
+  <div class="wrap">
+    <span class="eyebrow">A gift to Camp Chief Little Turtle</span>
+    <h1>Two kayaks for the CCLT waterfront</h1>
+    <p class="lede">Pack 3049 is giving two Old Town Twin Heron tandem kayaks to Camp Chief Little Turtle for the
+       waterfront program, so the Scouts who come after ours can enjoy the water for years to come.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="grid grid--2" style="align-items:center">
+      <div>
+        <span class="eyebrow">The gift</span>
+        <h2>Meet Serenity and Firefly</h2>
+        <p>Camp Chief Little Turtle is where our Scouts spend the best three days of the year, and the waterfront is
+           one of the places they talk about long after camp ends. This year the pack is giving something back:
+           two tandem kayaks that will stay at CCLT for the waterfront program, ready for every Scout who paddles
+           out after ours.</p>
+        <p>Each Twin Heron seats two, so a Scout and a buddy, or a Scout and a parent, can share a boat. The names
+           <strong>Serenity</strong> and <strong>Firefly</strong> were sponsored by a generous donor.</p>
+        <div class="bigevent__meta">
+          <div data-until="2026-12-14"><span class="k">See them</span><span class="v">Monday, December 14, 6:30 PM<small>On display at our Crossover and Awards Ceremony</small></span></div>
+          <div data-from="2026-12-15"><span class="k">Shown</span><span class="v">Monday, December 14<small>On display at our Crossover and Awards Ceremony</small></span></div>
+          <div><span class="k">Where</span><span class="v">Cedar Creek Church<small>12606 Leo Road, Fort Wayne, IN 46845</small></span></div>
+          <div><span class="k">Then</span><span class="v">Delivered to Camp Chief Little Turtle<small>For the CCLT waterfront program</small></span></div>
+        </div>
+      </div>
+      <div>
+        __KAYAK_ART__
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--tint" id="progress">
+  <div class="wrap">
+    <span class="eyebrow">Where the gift stands</span>
+    <h2>__KAYAK_PCT__ percent of the way there</h2>
+    <p class="lede" style="max-width:68ch">Generous donors have already given most of what the two kayaks cost.
+       Here is where the combined total stands today.</p>
+    <div class="facts" style="margin-top:1.6rem">
+      <div class="fact"><div class="fact__num">__KAYAK_RAISED__</div><div class="fact__label">raised so far, all gifts combined</div></div>
+      <div class="fact"><div class="fact__num">__KAYAK_REMAINING__</div><div class="fact__label">still needed to finish the gift</div></div>
+      <div class="fact"><div class="fact__num">__KAYAK_TOTAL__</div><div class="fact__label">for both kayaks</div></div>
+    </div>
+    <div class="calc__bar kayak-bar" role="img" aria-label="__KAYAK_RAISED__ raised of __KAYAK_TOTAL__"><i style="width:__KAYAK_PCT__%"></i></div>
+    <div class="calc__scale"><span>$0</span><span>__KAYAK_RAISED__ raised</span><span>__KAYAK_TOTAL__</span></div>
+  </div>
+</section>
+
+<section class="section" id="give">
+  <div class="wrap">
+    <div class="bigevent">
+      <span class="eyebrow">Ways to give</span>
+      <h2>Help us finish the gift</h2>
+      <p class="lede" style="max-width:68ch">__KAYAK_REMAINING__ stands between our Scouts and two finished kayaks
+         for Camp Chief Little Turtle. Any amount helps, and every gift is counted toward the combined total above.</p>
+      <div class="give-ways">
+        <div>
+          <h3>Current Pack 3049 families: give in Square</h3>
+          <p>Use the same Square login your Scout had for the popcorn sale. It takes about a minute:</p>
+          <ol class="steps">
+            <li>Open the Square app and sign in with your Scout's popcorn login.</li>
+            <li>Tap the <strong>Kayak Gift</strong> category, then __SQUARE_ITEM_TEXT__. You can also search for "Kayak".</li>
+            <li>Type in any amount you choose.</li>
+            <li>Charge your own card, or ring it as cash or check if you hand that to a leader.</li>
+          </ol>
+          <p class="muted">Every gift rung this way is counted toward the combined total above. It does not count
+             toward popcorn sales.</p>
+        </div>
+        __OUTSIDE_GIVE__
+        <div data-until="2026-12-14">
+          <h3>In person on December 14</h3>
+          <p>Give at the <strong>Crossover and Awards Ceremony on Monday, December 14 at 6:30 PM at Cedar Creek
+             Church</strong>, where the kayaks will be on display.</p>
+        </div>
+      </div>
+      <p class="muted" style="margin-bottom:0">Gifts are never listed by name or amount on this site. Questions about
+         giving? Reach any of the leaders on the <a href="contact.html">contact page</a>.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section section--tint" id="pledge">
+  <div class="wrap">
+    <div class="grid grid--2" style="align-items:start">
+      <div>
+        <span class="eyebrow">Pledge now, give later</span>
+        <h2>Make a pledge</h2>
+        <p>Not ready to give today, or would rather talk it over first? Leave a pledge and a Pack 3049 leader will
+           follow up with you about how and when to give.</p>
+        <p class="muted">Your pledge goes only to the pack inbox so a leader can follow up. It is never posted on this
+           site, and we will not use it for anything else.</p>
+      </div>
+      <form class="pledge" method="post" action="__PLEDGE_ACTION__" accept-charset="UTF-8">
+        <fieldset__PLEDGE_OPEN__>
+          <legend class="visually-hidden">Kayak gift pledge</legend>
+          <div class="pledge__row">
+            <label for="pl-name">Your name</label>
+            <input id="pl-name" name="name" type="text" autocomplete="name" maxlength="120" required>
+          </div>
+          <div class="pledge__row">
+            <label for="pl-email">Email</label>
+            <input id="pl-email" name="email" type="email" autocomplete="email" maxlength="200" required>
+          </div>
+          <div class="pledge__row">
+            <label for="pl-phone">Phone <span class="pledge__opt">optional</span></label>
+            <input id="pl-phone" name="phone" type="tel" autocomplete="tel" maxlength="40">
+          </div>
+          <div class="pledge__row">
+            <label for="pl-amount">Pledge amount <span class="pledge__opt">optional</span></label>
+            <div class="pledge__money"><span aria-hidden="true">$</span><input id="pl-amount" name="amount" type="number" min="1" step="any" inputmode="decimal"></div>
+          </div>
+          <div class="pledge__row">
+            <label for="pl-how">How you plan to give <span class="pledge__opt">optional</span></label>
+            <select id="pl-how" name="how">
+              <option value="">Choose one</option>
+              <option>Square, under my popcorn login</option>
+              __HOW_ONLINE__<option>A check to Pack 3049</option>
+              <option>In person on December 14</option>
+              <option>Not sure yet, please contact me</option>
+            </select>
+          </div>
+          <div class="pledge__row">
+            <label for="pl-message">Anything else <span class="pledge__opt">optional</span></label>
+            <textarea id="pl-message" name="message" rows="3" maxlength="1000"></textarea>
+          </div>
+          <div class="pledge__trap" aria-hidden="true">
+            <label for="pl-website">Leave this empty</label>
+            <input id="pl-website" name="website" type="text" tabindex="-1" autocomplete="off">
+          </div>
+          <div class="btn-row" style="margin-top:1rem">
+            __PLEDGE_SUBMIT__
+          </div>
+        </fieldset>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section class="section section--tint" id="sponsor">
+  <div class="wrap">
+    <span class="eyebrow">With gratitude</span>
+    <h2>Thank you to our sponsor</h2>
+    <a class="sponsor" href="https://www.earthadventures.com">
+      <span class="sponsor__logo"><img src="images/sponsors/earth-adventures-logo.png" alt="Earth Adventures Unlimited logo" loading="lazy" onload="this.classList.add('is-loaded')" onerror="this.remove()"></span>
+      <span class="sponsor__text">
+        <b>Earth Adventures Unlimited</b>
+        <span class="sponsor__addr">1804 W. Main St., Fort Wayne, Indiana</span>
+        <span class="sponsor__thanks">Thank you for your generous support of Scouting America, of Pack 3049, and of this
+          gift to Camp Chief Little Turtle. Our Scouts, and the Scouts who paddle these kayaks for years to come,
+          are grateful.</span>
+        <span class="sponsor__link">Visit earthadventures.com</span>
+      </span>
+    </a>
+  </div>
+</section>
+""".replace("__KAYAK_ART__", KAYAK_ART).replace("__OUTSIDE_GIVE__", _OUTSIDE_GIVE).replace("__HOW_ONLINE__", _HOW_ONLINE)
+     .replace("__SQUARE_ITEM_TEXT__", _SQUARE_ITEM_TEXT).replace("__PLEDGE_ACTION__", _PLEDGE_ACTION)
+     .replace("__PLEDGE_OPEN__", _PLEDGE_OPEN).replace("__PLEDGE_SUBMIT__", _PLEDGE_SUBMIT),
+)
+
+# Fill the kayak art and numbers into every page that shows them (this page and the home page block).
+for _name, (_t, _d, _b) in list(PAGES.items()):
+    PAGES[_name] = (_t, _d, _b.replace("__KAYAK_ART__", KAYAK_ART)
+                                 .replace("__KAYAK_RAISED__", _usd(KAYAK_RAISED))
+                                 .replace("__KAYAK_REMAINING__", _usd(KAYAK_REMAINING))
+                                 .replace("__KAYAK_TOTAL__", _usd(KAYAK_TOTAL))
+                                 .replace("__KAYAK_PCT__", str(_KAYAK_PCT)))
 
 # ---------------------------------------------------------------- 404
 PAGES["404.html"] = (

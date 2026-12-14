@@ -18,6 +18,7 @@ NAV = [
     ("calendar.html", "Calendar"),
     ("popcorn.html", "Popcorn"),
     ("camp.html", "Camp"),
+    ("kayaks.html", "Kayaks"),
     ("gallery.html", "Gallery"),
     ("faq.html", "FAQ"),
     ("contact.html", "Contact"),
@@ -138,13 +139,23 @@ BANNER = """<div class="eventbar" data-until="2026-11-09">  <!-- This Monday: Cu
     <a class="eventbar__cta" href="index.html#meetings">Details</a>
   </div>
 </div>
-<div class="eventbar" data-from="2026-12-08" data-until="2026-12-14">  <!-- This Monday: AOL crossover -->
+<div class="eventbar" data-from="2026-12-08" data-until="2026-12-13">  <!-- This Monday: AOL crossover -->
   <div class="wrap">
     <span class="eventbar__tag">Monday Dec 14</span>
-    <p class="eventbar__text">Pack meeting: Arrow of Light crossover and awards, 6:30 PM
-      <span>Our oldest Scouts cross over to Scouts BSA and the fall's awards are handed out. Bring the
-      whole family and a camera.</span></p>
-    <a class="eventbar__cta" href="index.html#meetings">Details</a>
+    <p class="eventbar__text">Crossover and Awards Ceremony, 6:30 PM at Cedar Creek Church
+      <span>Our oldest Scouts cross over to Scouts BSA, the fall's awards are handed out, and our two kayaks
+      for Camp Chief Little Turtle will be on display. Bring the whole family and a camera.</span></p>
+    <a class="eventbar__cta" href="kayaks.html">See the kayak gift</a>
+  </div>
+</div>
+<div class="eventbar" data-from="2026-12-14" data-until="2026-12-14">  <!-- Tonight: Awards and Crossover -->
+  <div class="wrap">
+    <span class="eventbar__tag">Tonight</span>
+    <p class="eventbar__text">Awards and Crossover Ceremony tonight, 6:30 PM at Cedar Creek Church
+      <span>Dress your best and wear your Class A uniform. Grandparents and family are welcome. With rain
+      possibly turning to snow, please allow extra travel time and drive safely. Our two kayaks for Camp Chief
+      Little Turtle will be on display.</span></p>
+    <a class="eventbar__cta" href="kayaks.html">See the kayak gift</a>
   </div>
 </div>
 <div class="eventbar eventbar--quiet" data-from="2026-12-08" data-until="2026-12-31">  <!-- Volunteer roles, back after the popcorn settle up -->
